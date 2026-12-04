@@ -1,55 +1,19 @@
 {
- "generatedAt": "2026-12-01T10:24:25.560Z",
+ "generatedAt": "2026-12-04T10:53:29.137Z",
  "players": [
-  {
-   "playerName": "Los Angeles Rams",
-   "playerId": "los angeles rams",
-   "position": "DST",
-   "projection": {
-    "pointsAllowed": 23,
-    "sacks": 2.0124999999999997,
-    "takeaways": 1.2249999999999999,
-    "defensiveTds": 0.105
-   },
-   "points": 5.51,
-   "floor": 1.01,
-   "ceiling": 14.51,
-   "lines": [],
-   "gameId": "06e52a676b516186989e3b181a37c8a7",
-   "team": "Los Angeles Rams",
-   "opponent": "Kansas City Chiefs"
-  },
-  {
-   "playerName": "Kansas City Chiefs",
-   "playerId": "kansas city chiefs",
-   "position": "DST",
-   "projection": {
-    "pointsAllowed": 20.5,
-    "sacks": 2.5875,
-    "takeaways": 1.575,
-    "defensiveTds": 0.135
-   },
-   "points": 7.54,
-   "floor": 3.04,
-   "ceiling": 16.54,
-   "lines": [],
-   "gameId": "06e52a676b516186989e3b181a37c8a7",
-   "team": "Kansas City Chiefs",
-   "opponent": "Los Angeles Rams"
-  },
   {
    "playerName": "Atlanta Falcons",
    "playerId": "atlanta falcons",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 29,
-    "sacks": 1.6674999999999998,
-    "takeaways": 1.015,
-    "defensiveTds": 0.087
+    "pointsAllowed": 30,
+    "sacks": 1.7249999999999999,
+    "takeaways": 1.0499999999999998,
+    "defensiveTds": 0.09
    },
-   "points": 3.44,
-   "floor": -1.06,
-   "ceiling": 12.44,
+   "points": 3.42,
+   "floor": -1.08,
+   "ceiling": 12.42,
    "lines": [],
    "gameId": "c94419ba8fb818fc36a5b21b526aab75",
    "team": "Atlanta Falcons",
@@ -60,14 +24,14 @@
    "playerId": "detroit lions",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 23.5,
-    "sacks": 2.9324999999999997,
-    "takeaways": 1.7849999999999997,
-    "defensiveTds": 0.153
+    "pointsAllowed": 25,
+    "sacks": 2.875,
+    "takeaways": 1.75,
+    "defensiveTds": 0.15
    },
-   "points": 7.73,
-   "floor": 3.23,
-   "ceiling": 16.73,
+   "points": 7.26,
+   "floor": 2.76,
+   "ceiling": 16.26,
    "lines": [],
    "gameId": "c94419ba8fb818fc36a5b21b526aab75",
    "team": "Detroit Lions",
@@ -78,14 +42,14 @@
    "playerId": "chicago bears",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 22,
-    "sacks": 2.7024999999999997,
-    "takeaways": 1.645,
-    "defensiveTds": 0.141
+    "pointsAllowed": 20.75,
+    "sacks": 2.6449999999999996,
+    "takeaways": 1.6099999999999999,
+    "defensiveTds": 0.13799999999999998
    },
-   "points": 7.49,
-   "floor": 2.99,
-   "ceiling": 16.49,
+   "points": 7.63,
+   "floor": 3.13,
+   "ceiling": 16.63,
    "lines": [],
    "gameId": "0236f9aa68d65ea03bd1ca025b749c20",
    "team": "Chicago Bears",
@@ -96,14 +60,14 @@
    "playerId": "jacksonville jaguars",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 25.5,
-    "sacks": 1.8974999999999997,
-    "takeaways": 1.1549999999999998,
-    "defensiveTds": 0.09899999999999999
+    "pointsAllowed": 23.75,
+    "sacks": 1.9549999999999998,
+    "takeaways": 1.19,
+    "defensiveTds": 0.102
    },
-   "points": 4.69,
-   "floor": 0.19,
-   "ceiling": 13.69,
+   "points": 5.2,
+   "floor": 0.7,
+   "ceiling": 14.2,
    "lines": [],
    "gameId": "0236f9aa68d65ea03bd1ca025b749c20",
    "team": "Jacksonville Jaguars",
@@ -114,14 +78,14 @@
    "playerId": "cleveland browns",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 25,
+    "pointsAllowed": 24.75,
     "sacks": 1.4949999999999999,
     "takeaways": 0.9099999999999999,
     "defensiveTds": 0.078
    },
-   "points": 3.77,
-   "floor": -0.73,
-   "ceiling": 12.77,
+   "points": 3.82,
+   "floor": -0.68,
+   "ceiling": 12.82,
    "lines": [],
    "gameId": "b447fab53534af892f98a74eae26c1c6",
    "team": "Cleveland Browns",
@@ -132,68 +96,32 @@
    "playerId": "cincinnati bengals",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 18,
+    "pointsAllowed": 17.75,
     "sacks": 3.105,
     "takeaways": 1.89,
     "defensiveTds": 0.162
    },
-   "points": 9.44,
-   "floor": 4.94,
-   "ceiling": 18.44,
+   "points": 9.5,
+   "floor": 5,
+   "ceiling": 18.5,
    "lines": [],
    "gameId": "b447fab53534af892f98a74eae26c1c6",
    "team": "Cincinnati Bengals",
    "opponent": "Cleveland Browns"
   },
   {
-   "playerName": "Denver Broncos",
-   "playerId": "denver broncos",
-   "position": "DST",
-   "projection": {
-    "pointsAllowed": 10.5,
-    "sacks": 3.2199999999999998,
-    "takeaways": 1.9599999999999997,
-    "defensiveTds": 0.16799999999999998
-   },
-   "points": 12.07,
-   "floor": 7.57,
-   "ceiling": 21.07,
-   "lines": [],
-   "gameId": "9a55467e1cd6310ae2af20d8154612e1",
-   "team": "Denver Broncos",
-   "opponent": "Miami Dolphins"
-  },
-  {
-   "playerName": "Miami Dolphins",
-   "playerId": "miami dolphins",
-   "position": "DST",
-   "projection": {
-    "pointsAllowed": 25.5,
-    "sacks": 1.38,
-    "takeaways": 0.84,
-    "defensiveTds": 0.072
-   },
-   "points": 3.38,
-   "floor": -1.12,
-   "ceiling": 12.38,
-   "lines": [],
-   "gameId": "9a55467e1cd6310ae2af20d8154612e1",
-   "team": "Miami Dolphins",
-   "opponent": "Denver Broncos"
-  },
-  {
    "playerName": "New Orleans Saints",
    "playerId": "new orleans saints",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 25.75,
-    "sacks": 1.4949999999999999,
-    "takeaways": 0.9099999999999999,
-    "defensiveTds": 0.078
+    "pointsAllowed": 24.75,
+    "sacks": 1.6099999999999999,
+    "takeaways": 0.9799999999999999,
+    "defensiveTds": 0.08399999999999999
    },
-   "points": 3.62,
-   "floor": -0.88,
-   "ceiling": 12.62,
+   "points": 4.12,
+   "floor": -0.38,
+   "ceiling": 13.12,
    "lines": [],
    "gameId": "1ccb61b811b7aae4270df22a67e6459f",
    "team": "New Orleans Saints",
@@ -205,13 +133,13 @@
    "position": "DST",
    "projection": {
     "pointsAllowed": 18.75,
-    "sacks": 3.105,
-    "takeaways": 1.89,
-    "defensiveTds": 0.162
+    "sacks": 2.9899999999999998,
+    "takeaways": 1.8199999999999998,
+    "defensiveTds": 0.156
    },
-   "points": 9.26,
-   "floor": 4.76,
-   "ceiling": 18.26,
+   "points": 8.97,
+   "floor": 4.47,
+   "ceiling": 17.97,
    "lines": [],
    "gameId": "1ccb61b811b7aae4270df22a67e6459f",
    "team": "Green Bay Packers",
@@ -222,14 +150,14 @@
    "playerId": "tampa bay buccaneers",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 16.75,
-    "sacks": 3.105,
-    "takeaways": 1.89,
-    "defensiveTds": 0.162
+    "pointsAllowed": 17.5,
+    "sacks": 2.9899999999999998,
+    "takeaways": 1.8199999999999998,
+    "defensiveTds": 0.156
    },
-   "points": 9.75,
-   "floor": 5.25,
-   "ceiling": 18.75,
+   "points": 9.27,
+   "floor": 4.77,
+   "ceiling": 18.27,
    "lines": [],
    "gameId": "f8a92363386bd337975650879086cca6",
    "team": "Tampa Bay Buccaneers",
@@ -240,14 +168,14 @@
    "playerId": "los angeles chargers",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 23.75,
-    "sacks": 1.4949999999999999,
-    "takeaways": 0.9099999999999999,
-    "defensiveTds": 0.078
+    "pointsAllowed": 23.5,
+    "sacks": 1.6099999999999999,
+    "takeaways": 0.9799999999999999,
+    "defensiveTds": 0.08399999999999999
    },
-   "points": 4.04,
-   "floor": -0.46,
-   "ceiling": 13.04,
+   "points": 4.39,
+   "floor": -0.11,
+   "ceiling": 13.39,
    "lines": [],
    "gameId": "f8a92363386bd337975650879086cca6",
    "team": "Los Angeles Chargers",
@@ -258,14 +186,14 @@
    "playerId": "new york giants",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 26,
-    "sacks": 1.6099999999999999,
-    "takeaways": 0.9799999999999999,
-    "defensiveTds": 0.08399999999999999
+    "pointsAllowed": 26.25,
+    "sacks": 1.5525,
+    "takeaways": 0.945,
+    "defensiveTds": 0.081
    },
-   "points": 3.86,
-   "floor": -0.64,
-   "ceiling": 12.86,
+   "points": 3.66,
+   "floor": -0.84,
+   "ceiling": 12.66,
    "lines": [],
    "gameId": "a5495c3360b3bb13da76ba23a675c9ef",
    "team": "New York Giants",
@@ -276,14 +204,14 @@
    "playerId": "san francisco ers",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 20,
-    "sacks": 2.9899999999999998,
-    "takeaways": 1.8199999999999998,
-    "defensiveTds": 0.156
+    "pointsAllowed": 19.75,
+    "sacks": 3.0475,
+    "takeaways": 1.8549999999999998,
+    "defensiveTds": 0.159
    },
-   "points": 8.68,
-   "floor": 4.18,
-   "ceiling": 17.68,
+   "points": 8.88,
+   "floor": 4.38,
+   "ceiling": 17.88,
    "lines": [],
    "gameId": "a5495c3360b3bb13da76ba23a675c9ef",
    "team": "San Francisco 49ers",
@@ -294,14 +222,14 @@
    "playerId": "tennessee titans",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 27,
-    "sacks": 1.6674999999999998,
-    "takeaways": 1.015,
-    "defensiveTds": 0.087
+    "pointsAllowed": 23.25,
+    "sacks": 1.8974999999999997,
+    "takeaways": 1.1549999999999998,
+    "defensiveTds": 0.09899999999999999
    },
-   "points": 3.81,
-   "floor": -0.69,
-   "ceiling": 12.81,
+   "points": 5.17,
+   "floor": 0.67,
+   "ceiling": 14.17,
    "lines": [],
    "gameId": "ae3429e95ee704c7fd001cade20072d0",
    "team": "Tennessee Titans",
@@ -312,14 +240,14 @@
    "playerId": "washington commanders",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 21.5,
-    "sacks": 2.9324999999999997,
-    "takeaways": 1.7849999999999997,
-    "defensiveTds": 0.153
+    "pointsAllowed": 19.75,
+    "sacks": 2.7024999999999997,
+    "takeaways": 1.645,
+    "defensiveTds": 0.141
    },
-   "points": 8.18,
-   "floor": 3.68,
-   "ceiling": 17.18,
+   "points": 8.01,
+   "floor": 3.51,
+   "ceiling": 17.01,
    "lines": [],
    "gameId": "ae3429e95ee704c7fd001cade20072d0",
    "team": "Washington Commanders",
@@ -362,8 +290,26 @@
    "opponent": "Arizona Cardinals"
   },
   {
-   "playerName": "New England Patriots",
-   "playerId": "new england patriots",
+   "playerName": "Denver Broncos",
+   "playerId": "denver broncos",
+   "position": "DST",
+   "projection": {
+    "pointsAllowed": 9.75,
+    "sacks": 3.2199999999999998,
+    "takeaways": 1.9599999999999997,
+    "defensiveTds": 0.16799999999999998
+   },
+   "points": 12.38,
+   "floor": 7.88,
+   "ceiling": 21.38,
+   "lines": [],
+   "gameId": "9a55467e1cd6310ae2af20d8154612e1",
+   "team": "Denver Broncos",
+   "opponent": "Miami Dolphins"
+  },
+  {
+   "playerName": "Miami Dolphins",
+   "playerId": "miami dolphins",
    "position": "DST",
    "projection": {
     "pointsAllowed": 26.25,
@@ -375,6 +321,24 @@
    "floor": -1.27,
    "ceiling": 12.23,
    "lines": [],
+   "gameId": "9a55467e1cd6310ae2af20d8154612e1",
+   "team": "Miami Dolphins",
+   "opponent": "Denver Broncos"
+  },
+  {
+   "playerName": "New England Patriots",
+   "playerId": "new england patriots",
+   "position": "DST",
+   "projection": {
+    "pointsAllowed": 26.5,
+    "sacks": 1.38,
+    "takeaways": 0.84,
+    "defensiveTds": 0.072
+   },
+   "points": 3.18,
+   "floor": -1.32,
+   "ceiling": 12.18,
+   "lines": [],
    "gameId": "4116dbff75ab7957b69c2152f204b74d",
    "team": "New England Patriots",
    "opponent": "Buffalo Bills"
@@ -384,14 +348,14 @@
    "playerId": "buffalo bills",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 16.75,
+    "pointsAllowed": 17.5,
     "sacks": 3.2199999999999998,
     "takeaways": 1.9599999999999997,
     "defensiveTds": 0.16799999999999998
    },
-   "points": 10.04,
-   "floor": 5.54,
-   "ceiling": 19.04,
+   "points": 9.86,
+   "floor": 5.36,
+   "ceiling": 18.86,
    "lines": [],
    "gameId": "4116dbff75ab7957b69c2152f204b74d",
    "team": "Buffalo Bills",
@@ -402,14 +366,14 @@
    "playerId": "minnesota vikings",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 18.5,
-    "sacks": 3.0475,
-    "takeaways": 1.8549999999999998,
-    "defensiveTds": 0.159
+    "pointsAllowed": 18.75,
+    "sacks": 3.105,
+    "takeaways": 1.89,
+    "defensiveTds": 0.162
    },
-   "points": 9.18,
-   "floor": 4.68,
-   "ceiling": 18.18,
+   "points": 9.26,
+   "floor": 4.76,
+   "ceiling": 18.26,
    "lines": [],
    "gameId": "c186c605febd6370b292469c9151cfb3",
    "team": "Minnesota Vikings",
@@ -420,14 +384,14 @@
    "playerId": "carolina panthers",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 25,
-    "sacks": 1.5525,
-    "takeaways": 0.945,
-    "defensiveTds": 0.081
+    "pointsAllowed": 25.75,
+    "sacks": 1.4949999999999999,
+    "takeaways": 0.9099999999999999,
+    "defensiveTds": 0.078
    },
-   "points": 3.92,
-   "floor": -0.58,
-   "ceiling": 12.92,
+   "points": 3.62,
+   "floor": -0.88,
+   "ceiling": 12.62,
    "lines": [],
    "gameId": "c186c605febd6370b292469c9151cfb3",
    "team": "Carolina Panthers",
@@ -438,14 +402,14 @@
    "playerId": "pittsburgh steelers",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 21.75,
-    "sacks": 1.9549999999999998,
-    "takeaways": 1.19,
-    "defensiveTds": 0.102
+    "pointsAllowed": 20.25,
+    "sacks": 2.0124999999999997,
+    "takeaways": 1.2249999999999999,
+    "defensiveTds": 0.105
    },
-   "points": 5.65,
-   "floor": 1.15,
-   "ceiling": 14.65,
+   "points": 6.14,
+   "floor": 1.64,
+   "ceiling": 15.14,
    "lines": [],
    "gameId": "26bf8e165d2d273ed0772a355f07ab16",
    "team": "Pittsburgh Steelers",
@@ -456,14 +420,14 @@
    "playerId": "houston texans",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 18.75,
-    "sacks": 2.6449999999999996,
-    "takeaways": 1.6099999999999999,
-    "defensiveTds": 0.13799999999999998
+    "pointsAllowed": 17.75,
+    "sacks": 2.5875,
+    "takeaways": 1.575,
+    "defensiveTds": 0.135
    },
-   "points": 8.1,
-   "floor": 3.6,
-   "ceiling": 17.1,
+   "points": 8.19,
+   "floor": 3.69,
+   "ceiling": 17.19,
    "lines": [],
    "gameId": "26bf8e165d2d273ed0772a355f07ab16",
    "team": "Houston Texans",
@@ -504,6 +468,42 @@
    "gameId": "0db4646c964ecdff19957373fe707546",
    "team": "Dallas Cowboys",
    "opponent": "Seattle Seahawks"
+  },
+  {
+   "playerName": "New England Patriots",
+   "playerId": "new england patriots",
+   "position": "DST",
+   "projection": {
+    "pointsAllowed": 22,
+    "sacks": 1.6674999999999998,
+    "takeaways": 1.015,
+    "defensiveTds": 0.087
+   },
+   "points": 4.87,
+   "floor": 0.37,
+   "ceiling": 13.87,
+   "lines": [],
+   "gameId": "01548e41e7ba5318bb25c9bc2a32f73d",
+   "team": "New England Patriots",
+   "opponent": "Minnesota Vikings"
+  },
+  {
+   "playerName": "Minnesota Vikings",
+   "playerId": "minnesota vikings",
+   "position": "DST",
+   "projection": {
+    "pointsAllowed": 16.5,
+    "sacks": 2.9324999999999997,
+    "takeaways": 1.7849999999999997,
+    "defensiveTds": 0.153
+   },
+   "points": 9.38,
+   "floor": 4.88,
+   "ceiling": 18.38,
+   "lines": [],
+   "gameId": "01548e41e7ba5318bb25c9bc2a32f73d",
+   "team": "Minnesota Vikings",
+   "opponent": "New England Patriots"
   }
  ]
 }
