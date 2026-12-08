@@ -1,43 +1,19 @@
 {
- "generatedAt": "2026-12-06T22:18:13.042Z",
+ "generatedAt": "2026-12-08T07:25:50.313Z",
  "demo": false,
  "stake": 5,
  "minPayout": 100,
  "games": [
-  {
-   "gameId": "26bf8e165d2d273ed0772a355f07ab16",
-   "home": "Pittsburgh Steelers",
-   "away": "Houston Texans",
-   "commenceTime": "2026-12-07T01:20:00Z",
-   "total": 36.5,
-   "homeSpread": 2,
-   "teamTotals": {
-    "Pittsburgh Steelers": 17.25,
-    "Houston Texans": 19.25
-   }
-  },
-  {
-   "gameId": "0db4646c964ecdff19957373fe707546",
-   "home": "Seattle Seahawks",
-   "away": "Dallas Cowboys",
-   "commenceTime": "2026-12-08T01:15:00Z",
-   "total": 51.5,
-   "homeSpread": -7,
-   "teamTotals": {
-    "Seattle Seahawks": 29.25,
-    "Dallas Cowboys": 22.25
-   }
-  },
   {
    "gameId": "01548e41e7ba5318bb25c9bc2a32f73d",
    "home": "New England Patriots",
    "away": "Minnesota Vikings",
    "commenceTime": "2026-12-11T01:15:00Z",
    "total": 39.5,
-   "homeSpread": 6.5,
+   "homeSpread": 5.5,
    "teamTotals": {
-    "New England Patriots": 16.5,
-    "Minnesota Vikings": 23
+    "New England Patriots": 17,
+    "Minnesota Vikings": 22.5
    }
   },
   {
@@ -45,11 +21,11 @@
    "home": "Cleveland Browns",
    "away": "Atlanta Falcons",
    "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 37.5,
-   "homeSpread": -3.5,
+   "total": 36.5,
+   "homeSpread": -4.5,
    "teamTotals": {
     "Cleveland Browns": 20.5,
-    "Atlanta Falcons": 17
+    "Atlanta Falcons": 16
    }
   },
   {
@@ -57,11 +33,35 @@
    "home": "Baltimore Ravens",
    "away": "Tampa Bay Buccaneers",
    "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 44.5,
-   "homeSpread": -1.5,
+   "total": 43,
+   "homeSpread": -2.5,
    "teamTotals": {
-    "Baltimore Ravens": 23,
-    "Tampa Bay Buccaneers": 21.5
+    "Baltimore Ravens": 22.75,
+    "Tampa Bay Buccaneers": 20.25
+   }
+  },
+  {
+   "gameId": "dcc7b377d3b3ec990304612bbef47d3d",
+   "home": "Carolina Panthers",
+   "away": "New Orleans Saints",
+   "commenceTime": "2026-12-13T18:00:00Z",
+   "total": 45.5,
+   "homeSpread": -5.5,
+   "teamTotals": {
+    "Carolina Panthers": 25.5,
+    "New Orleans Saints": 20
+   }
+  },
+  {
+   "gameId": "2c6added7199a59f1e9dae8492c29da4",
+   "home": "Miami Dolphins",
+   "away": "Chicago Bears",
+   "commenceTime": "2026-12-13T18:00:00Z",
+   "total": 43,
+   "homeSpread": 17,
+   "teamTotals": {
+    "Miami Dolphins": 13,
+    "Chicago Bears": 30
    }
   },
   {
@@ -69,252 +69,123 @@
    "home": "Cincinnati Bengals",
    "away": "Kansas City Chiefs",
    "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 47.5,
-   "homeSpread": 1.5,
+   "total": 47.75,
+   "homeSpread": 2.5,
    "teamTotals": {
-    "Cincinnati Bengals": 23,
-    "Kansas City Chiefs": 24.5
+    "Cincinnati Bengals": 22.625,
+    "Kansas City Chiefs": 25.125
+   }
+  },
+  {
+   "gameId": "5185ace33aebc87d39074147940f2fa5",
+   "home": "New York Jets",
+   "away": "Denver Broncos",
+   "commenceTime": "2026-12-13T18:00:00Z",
+   "total": 42.5,
+   "homeSpread": 3,
+   "teamTotals": {
+    "New York Jets": 19.75,
+    "Denver Broncos": 22.75
+   }
+  },
+  {
+   "gameId": "a31f461ccd92e1072f23ccfae281ae9a",
+   "home": "Detroit Lions",
+   "away": "Tennessee Titans",
+   "commenceTime": "2026-12-13T18:00:00Z",
+   "total": 55,
+   "homeSpread": -8.5,
+   "teamTotals": {
+    "Detroit Lions": 31.75,
+    "Tennessee Titans": 23.25
+   }
+  },
+  {
+   "gameId": "5dc9cb8fba610d682dc670ae4e7d59f3",
+   "home": "Washington Commanders",
+   "away": "Houston Texans",
+   "commenceTime": "2026-12-13T18:00:00Z",
+   "total": 45,
+   "homeSpread": 2.5,
+   "teamTotals": {
+    "Washington Commanders": 21.25,
+    "Houston Texans": 23.75
+   }
+  },
+  {
+   "gameId": "45203f985f8d1567ad19b0617dd267f8",
+   "home": "Philadelphia Eagles",
+   "away": "Indianapolis Colts",
+   "commenceTime": "2026-12-13T18:00:00Z",
+   "total": 41,
+   "homeSpread": -3,
+   "teamTotals": {
+    "Philadelphia Eagles": 22,
+    "Indianapolis Colts": 19
+   }
+  },
+  {
+   "gameId": "484c491dc1dee090d740ba077b7d9709",
+   "home": "Las Vegas Raiders",
+   "away": "Los Angeles Chargers",
+   "commenceTime": "2026-12-13T21:05:00Z",
+   "total": 44.5,
+   "homeSpread": -3.5,
+   "teamTotals": {
+    "Las Vegas Raiders": 24,
+    "Los Angeles Chargers": 20.5
+   }
+  },
+  {
+   "gameId": "6174916c7e2df8d1b80a88cfbd259d44",
+   "home": "San Francisco 49ers",
+   "away": "Los Angeles Rams",
+   "commenceTime": "2026-12-13T21:25:00Z",
+   "total": 46.5,
+   "homeSpread": -6,
+   "teamTotals": {
+    "San Francisco 49ers": 26.25,
+    "Los Angeles Rams": 20.25
+   }
+  },
+  {
+   "gameId": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+   "home": "Seattle Seahawks",
+   "away": "New York Giants",
+   "commenceTime": "2026-12-13T21:25:00Z",
+   "total": 40.5,
+   "homeSpread": -7,
+   "teamTotals": {
+    "Seattle Seahawks": 23.75,
+    "New York Giants": 16.75
+   }
+  },
+  {
+   "gameId": "c4877c048defcb80e0ab37c0688f37f6",
+   "home": "Green Bay Packers",
+   "away": "Buffalo Bills",
+   "commenceTime": "2026-12-14T01:20:00Z",
+   "total": 49.5,
+   "homeSpread": 2.5,
+   "teamTotals": {
+    "Green Bay Packers": 23.5,
+    "Buffalo Bills": 26
+   }
+  },
+  {
+   "gameId": "690e2ee2ed5f0875f7cbaecdc51373f5",
+   "home": "Jacksonville Jaguars",
+   "away": "Pittsburgh Steelers",
+   "commenceTime": "2026-12-15T01:15:00Z",
+   "total": 41,
+   "homeSpread": -6.5,
+   "teamTotals": {
+    "Jacksonville Jaguars": 23.75,
+    "Pittsburgh Steelers": 17.25
    }
   }
  ],
- "legCount": 265,
+ "legCount": 0,
  "tickets": [],
- "stacks": [
-  {
-   "legs": [
-    {
-     "playerId": "mason rudolph",
-     "playerName": "Mason Rudolph",
-     "position": "QB",
-     "team": null,
-     "gameId": "26bf8e165d2d273ed0772a355f07ab16",
-     "marketKey": "player_pass_yds",
-     "stat": "passYards",
-     "label": "passing yards",
-     "line": 150.5,
-     "americanOdds": -114,
-     "oppositeAmericanOdds": -117,
-     "book": "BetRivers",
-     "modelProbability": 0.6117820214691718,
-     "fairProbability": 0.4969864995178399,
-     "edge": 11.479552195133191,
-     "description": "Mason Rudolph over 150.5 passing yards"
-    },
-    {
-     "playerId": "michael pittman",
-     "playerName": "Michael Pittman Jr.",
-     "position": "WR",
-     "team": null,
-     "gameId": "26bf8e165d2d273ed0772a355f07ab16",
-     "marketKey": "player_reception_yds",
-     "stat": "recYards",
-     "label": "receiving yards",
-     "line": 14.5,
-     "americanOdds": -115,
-     "oppositeAmericanOdds": -115,
-     "book": "BetMGM",
-     "modelProbability": 0.5991737161312991,
-     "fairProbability": 0.5,
-     "edge": 9.91737161312991,
-     "description": "Michael Pittman Jr. over 14.5 receiving yards"
-    },
-    {
-     "playerId": "david montgomery",
-     "playerName": "David Montgomery",
-     "position": "RB",
-     "team": null,
-     "gameId": "26bf8e165d2d273ed0772a355f07ab16",
-     "marketKey": "player_reception_yds",
-     "stat": "recYards",
-     "label": "receiving yards",
-     "line": 9.5,
-     "americanOdds": -108,
-     "oppositeAmericanOdds": -124,
-     "book": "BetRivers",
-     "modelProbability": 0.5783973299100827,
-     "fairProbability": 0.4839948783610755,
-     "edge": 9.440245154900722,
-     "description": "David Montgomery over 9.5 receiving yards"
-    },
-    {
-     "playerId": "germie bernard",
-     "playerName": "Germie Bernard",
-     "position": "WR",
-     "team": null,
-     "gameId": "26bf8e165d2d273ed0772a355f07ab16",
-     "marketKey": "player_reception_yds",
-     "stat": "recYards",
-     "label": "receiving yards",
-     "line": 22.5,
-     "americanOdds": -108,
-     "oppositeAmericanOdds": -116,
-     "book": "DraftKings",
-     "modelProbability": 0.5822540092995916,
-     "fairProbability": 0.49157113958192844,
-     "edge": 9.068286971766316,
-     "description": "Germie Bernard over 22.5 receiving yards"
-    },
-    {
-     "playerId": "robert tonyan",
-     "playerName": "Robert Tonyan",
-     "position": "FLEX",
-     "team": null,
-     "gameId": "26bf8e165d2d273ed0772a355f07ab16",
-     "marketKey": "player_anytime_td",
-     "stat": "anytimeTd",
-     "label": "to score a TD",
-     "line": null,
-     "americanOdds": 4500,
-     "oppositeAmericanOdds": null,
-     "book": "DraftKings",
-     "modelProbability": 0.020402637727243985,
-     "fairProbability": null,
-     "edge": null,
-     "description": "Robert Tonyan to score a TD"
-    },
-    {
-     "playerId": "brevin jordan",
-     "playerName": "Brevin Jordan",
-     "position": "FLEX",
-     "team": null,
-     "gameId": "26bf8e165d2d273ed0772a355f07ab16",
-     "marketKey": "player_anytime_td",
-     "stat": "anytimeTd",
-     "label": "to score a TD",
-     "line": null,
-     "americanOdds": 3500,
-     "oppositeAmericanOdds": null,
-     "book": "DraftKings",
-     "modelProbability": 0.02607003709592287,
-     "fairProbability": null,
-     "edge": null,
-     "description": "Brevin Jordan to score a TD"
-    }
-   ],
-   "decimal": 21557.03530431016,
-   "americanOdds": 2155604,
-   "stake": 5,
-   "payout": 107785.1765215508,
-   "profit": 107780.1765215508,
-   "independentProbability": 0.00006566231627206608,
-   "correlationAdjustment": 3.208047577766498,
-   "probability": 0.00021064783466713928,
-   "adjustedProbability": 0.00013628708119442701,
-   "expectedValue": 9.689727104148243,
-   "rawExpectedValue": 2.07742435019854,
-   "band": "long",
-   "style": "stack",
-   "gameCount": 1,
-   "note": "Correlated stack — these legs tend to hit together."
-  },
-  {
-   "legs": [
-    {
-     "playerId": "javonte williams",
-     "playerName": "Javonte Williams",
-     "position": "RB",
-     "team": null,
-     "gameId": "0db4646c964ecdff19957373fe707546",
-     "marketKey": "player_reception_yds",
-     "stat": "recYards",
-     "label": "receiving yards",
-     "line": 10.5,
-     "americanOdds": -114,
-     "oppositeAmericanOdds": -114,
-     "book": "FanDuel",
-     "modelProbability": 0.5833139027012069,
-     "fairProbability": 0.5,
-     "edge": 8.331390270120686,
-     "description": "Javonte Williams over 10.5 receiving yards"
-    },
-    {
-     "playerId": "aj barner",
-     "playerName": "AJ Barner",
-     "position": "WR",
-     "team": null,
-     "gameId": "0db4646c964ecdff19957373fe707546",
-     "marketKey": "player_reception_yds",
-     "stat": "recYards",
-     "label": "receiving yards",
-     "line": 24.5,
-     "americanOdds": -114,
-     "oppositeAmericanOdds": -114,
-     "book": "FanDuel",
-     "modelProbability": 0.5833139027012069,
-     "fairProbability": 0.5,
-     "edge": 8.331390270120686,
-     "description": "AJ Barner over 24.5 receiving yards"
-    },
-    {
-     "playerId": "brevyn spannford",
-     "playerName": "Brevyn Spann-Ford",
-     "position": "WR",
-     "team": null,
-     "gameId": "0db4646c964ecdff19957373fe707546",
-     "marketKey": "player_reception_yds",
-     "stat": "recYards",
-     "label": "receiving yards",
-     "line": 12.5,
-     "americanOdds": -114,
-     "oppositeAmericanOdds": -114,
-     "book": "FanDuel",
-     "modelProbability": 0.5833139027012069,
-     "fairProbability": 0.5,
-     "edge": 8.331390270120686,
-     "description": "Brevyn Spann-Ford over 12.5 receiving yards"
-    },
-    {
-     "playerId": "irv charles",
-     "playerName": "Irv Charles",
-     "position": "FLEX",
-     "team": null,
-     "gameId": "0db4646c964ecdff19957373fe707546",
-     "marketKey": "player_anytime_td",
-     "stat": "anytimeTd",
-     "label": "to score a TD",
-     "line": null,
-     "americanOdds": 3300,
-     "oppositeAmericanOdds": null,
-     "book": "FanDuel",
-     "modelProbability": 0.02825664658356322,
-     "fairProbability": null,
-     "edge": null,
-     "description": "Irv Charles to score a TD"
-    },
-    {
-     "playerId": "brady russell",
-     "playerName": "Brady Russell",
-     "position": "FLEX",
-     "team": null,
-     "gameId": "0db4646c964ecdff19957373fe707546",
-     "marketKey": "player_anytime_td",
-     "stat": "anytimeTd",
-     "label": "to score a TD",
-     "line": null,
-     "americanOdds": 2700,
-     "oppositeAmericanOdds": null,
-     "book": "FanDuel",
-     "modelProbability": 0.03431164228004105,
-     "fairProbability": null,
-     "edge": null,
-     "description": "Brady Russell to score a TD"
-    }
-   ],
-   "decimal": 6297.43530263023,
-   "americanOdds": 629644,
-   "stake": 5,
-   "payout": 31487.17651315115,
-   "profit": 31482.17651315115,
-   "independentProbability": 0.00019242837297420344,
-   "correlationAdjustment": 2.4038013054748992,
-   "probability": 0.00046255957416580103,
-   "adjustedProbability": 0.00032179731585550844,
-   "expectedValue": 5.132488885800647,
-   "rawExpectedValue": 1.0590261459772279,
-   "band": "long",
-   "style": "stack",
-   "gameCount": 1,
-   "note": "Correlated stack — these legs tend to hit together."
-  }
- ]
+ "stacks": []
 }
