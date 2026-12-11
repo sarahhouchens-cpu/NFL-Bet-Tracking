@@ -1,31 +1,19 @@
 {
- "generatedAt": "2026-12-08T07:25:50.313Z",
+ "generatedAt": "2026-12-11T11:18:18.485Z",
  "demo": false,
  "stake": 5,
  "minPayout": 100,
  "games": [
   {
-   "gameId": "01548e41e7ba5318bb25c9bc2a32f73d",
-   "home": "New England Patriots",
-   "away": "Minnesota Vikings",
-   "commenceTime": "2026-12-11T01:15:00Z",
-   "total": 39.5,
-   "homeSpread": 5.5,
-   "teamTotals": {
-    "New England Patriots": 17,
-    "Minnesota Vikings": 22.5
-   }
-  },
-  {
    "gameId": "f7fba6b1804e02292ee0ce4738484258",
    "home": "Cleveland Browns",
    "away": "Atlanta Falcons",
    "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 36.5,
-   "homeSpread": -4.5,
+   "total": 36,
+   "homeSpread": -3,
    "teamTotals": {
-    "Cleveland Browns": 20.5,
-    "Atlanta Falcons": 16
+    "Cleveland Browns": 19.5,
+    "Atlanta Falcons": 16.5
    }
   },
   {
@@ -33,11 +21,11 @@
    "home": "Baltimore Ravens",
    "away": "Tampa Bay Buccaneers",
    "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 43,
+   "total": 43.5,
    "homeSpread": -2.5,
    "teamTotals": {
-    "Baltimore Ravens": 22.75,
-    "Tampa Bay Buccaneers": 20.25
+    "Baltimore Ravens": 23,
+    "Tampa Bay Buccaneers": 20.5
    }
   },
   {
@@ -57,11 +45,11 @@
    "home": "Miami Dolphins",
    "away": "Chicago Bears",
    "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 43,
-   "homeSpread": 17,
+   "total": 40.5,
+   "homeSpread": 15.5,
    "teamTotals": {
-    "Miami Dolphins": 13,
-    "Chicago Bears": 30
+    "Miami Dolphins": 12.5,
+    "Chicago Bears": 28
    }
   },
   {
@@ -69,11 +57,11 @@
    "home": "Cincinnati Bengals",
    "away": "Kansas City Chiefs",
    "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 47.75,
+   "total": 48,
    "homeSpread": 2.5,
    "teamTotals": {
-    "Cincinnati Bengals": 22.625,
-    "Kansas City Chiefs": 25.125
+    "Cincinnati Bengals": 22.75,
+    "Kansas City Chiefs": 25.25
    }
   },
   {
@@ -82,10 +70,10 @@
    "away": "Denver Broncos",
    "commenceTime": "2026-12-13T18:00:00Z",
    "total": 42.5,
-   "homeSpread": 3,
+   "homeSpread": 2.5,
    "teamTotals": {
-    "New York Jets": 19.75,
-    "Denver Broncos": 22.75
+    "New York Jets": 20,
+    "Denver Broncos": 22.5
    }
   },
   {
@@ -93,11 +81,11 @@
    "home": "Detroit Lions",
    "away": "Tennessee Titans",
    "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 55,
-   "homeSpread": -8.5,
+   "total": 53.5,
+   "homeSpread": -9.5,
    "teamTotals": {
-    "Detroit Lions": 31.75,
-    "Tennessee Titans": 23.25
+    "Detroit Lions": 31.5,
+    "Tennessee Titans": 22
    }
   },
   {
@@ -106,10 +94,10 @@
    "away": "Houston Texans",
    "commenceTime": "2026-12-13T18:00:00Z",
    "total": 45,
-   "homeSpread": 2.5,
+   "homeSpread": 3,
    "teamTotals": {
-    "Washington Commanders": 21.25,
-    "Houston Texans": 23.75
+    "Washington Commanders": 21,
+    "Houston Texans": 24
    }
   },
   {
@@ -117,11 +105,11 @@
    "home": "Philadelphia Eagles",
    "away": "Indianapolis Colts",
    "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 41,
+   "total": 42.5,
    "homeSpread": -3,
    "teamTotals": {
-    "Philadelphia Eagles": 22,
-    "Indianapolis Colts": 19
+    "Philadelphia Eagles": 22.75,
+    "Indianapolis Colts": 19.75
    }
   },
   {
@@ -129,11 +117,11 @@
    "home": "Las Vegas Raiders",
    "away": "Los Angeles Chargers",
    "commenceTime": "2026-12-13T21:05:00Z",
-   "total": 44.5,
-   "homeSpread": -3.5,
+   "total": 43.5,
+   "homeSpread": -3,
    "teamTotals": {
-    "Las Vegas Raiders": 24,
-    "Los Angeles Chargers": 20.5
+    "Las Vegas Raiders": 23.25,
+    "Los Angeles Chargers": 20.25
    }
   },
   {
@@ -153,11 +141,11 @@
    "home": "Seattle Seahawks",
    "away": "New York Giants",
    "commenceTime": "2026-12-13T21:25:00Z",
-   "total": 40.5,
-   "homeSpread": -7,
+   "total": 40,
+   "homeSpread": -8,
    "teamTotals": {
-    "Seattle Seahawks": 23.75,
-    "New York Giants": 16.75
+    "Seattle Seahawks": 24,
+    "New York Giants": 16
    }
   },
   {
@@ -165,11 +153,11 @@
    "home": "Green Bay Packers",
    "away": "Buffalo Bills",
    "commenceTime": "2026-12-14T01:20:00Z",
-   "total": 49.5,
+   "total": 50.5,
    "homeSpread": 2.5,
    "teamTotals": {
-    "Green Bay Packers": 23.5,
-    "Buffalo Bills": 26
+    "Green Bay Packers": 24,
+    "Buffalo Bills": 26.5
    }
   },
   {
@@ -177,11 +165,23 @@
    "home": "Jacksonville Jaguars",
    "away": "Pittsburgh Steelers",
    "commenceTime": "2026-12-15T01:15:00Z",
-   "total": 41,
+   "total": 38.5,
    "homeSpread": -6.5,
    "teamTotals": {
-    "Jacksonville Jaguars": 23.75,
-    "Pittsburgh Steelers": 17.25
+    "Jacksonville Jaguars": 22.5,
+    "Pittsburgh Steelers": 16
+   }
+  },
+  {
+   "gameId": "790af233087803c297861901ffa271d7",
+   "home": "Los Angeles Chargers",
+   "away": "San Francisco 49ers",
+   "commenceTime": "2026-12-18T01:15:00Z",
+   "total": 46.5,
+   "homeSpread": 13.5,
+   "teamTotals": {
+    "Los Angeles Chargers": 16.5,
+    "San Francisco 49ers": 30
    }
   }
  ],
