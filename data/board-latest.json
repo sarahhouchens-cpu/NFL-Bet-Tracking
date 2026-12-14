@@ -1,175 +1,19 @@
 {
- "generatedAt": "2026-12-11T11:18:18.485Z",
+ "generatedAt": "2026-12-14T05:30:36.578Z",
  "demo": false,
  "stake": 5,
  "minPayout": 100,
  "games": [
   {
-   "gameId": "f7fba6b1804e02292ee0ce4738484258",
-   "home": "Cleveland Browns",
-   "away": "Atlanta Falcons",
-   "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 36,
-   "homeSpread": -3,
-   "teamTotals": {
-    "Cleveland Browns": 19.5,
-    "Atlanta Falcons": 16.5
-   }
-  },
-  {
-   "gameId": "bec99e2f2b4c80e345731d69ee38d831",
-   "home": "Baltimore Ravens",
-   "away": "Tampa Bay Buccaneers",
-   "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 43.5,
-   "homeSpread": -2.5,
-   "teamTotals": {
-    "Baltimore Ravens": 23,
-    "Tampa Bay Buccaneers": 20.5
-   }
-  },
-  {
-   "gameId": "dcc7b377d3b3ec990304612bbef47d3d",
-   "home": "Carolina Panthers",
-   "away": "New Orleans Saints",
-   "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 45.5,
-   "homeSpread": -5.5,
-   "teamTotals": {
-    "Carolina Panthers": 25.5,
-    "New Orleans Saints": 20
-   }
-  },
-  {
-   "gameId": "2c6added7199a59f1e9dae8492c29da4",
-   "home": "Miami Dolphins",
-   "away": "Chicago Bears",
-   "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 40.5,
-   "homeSpread": 15.5,
-   "teamTotals": {
-    "Miami Dolphins": 12.5,
-    "Chicago Bears": 28
-   }
-  },
-  {
-   "gameId": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
-   "home": "Cincinnati Bengals",
-   "away": "Kansas City Chiefs",
-   "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 48,
-   "homeSpread": 2.5,
-   "teamTotals": {
-    "Cincinnati Bengals": 22.75,
-    "Kansas City Chiefs": 25.25
-   }
-  },
-  {
-   "gameId": "5185ace33aebc87d39074147940f2fa5",
-   "home": "New York Jets",
-   "away": "Denver Broncos",
-   "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 42.5,
-   "homeSpread": 2.5,
-   "teamTotals": {
-    "New York Jets": 20,
-    "Denver Broncos": 22.5
-   }
-  },
-  {
-   "gameId": "a31f461ccd92e1072f23ccfae281ae9a",
-   "home": "Detroit Lions",
-   "away": "Tennessee Titans",
-   "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 53.5,
-   "homeSpread": -9.5,
-   "teamTotals": {
-    "Detroit Lions": 31.5,
-    "Tennessee Titans": 22
-   }
-  },
-  {
-   "gameId": "5dc9cb8fba610d682dc670ae4e7d59f3",
-   "home": "Washington Commanders",
-   "away": "Houston Texans",
-   "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 45,
-   "homeSpread": 3,
-   "teamTotals": {
-    "Washington Commanders": 21,
-    "Houston Texans": 24
-   }
-  },
-  {
-   "gameId": "45203f985f8d1567ad19b0617dd267f8",
-   "home": "Philadelphia Eagles",
-   "away": "Indianapolis Colts",
-   "commenceTime": "2026-12-13T18:00:00Z",
-   "total": 42.5,
-   "homeSpread": -3,
-   "teamTotals": {
-    "Philadelphia Eagles": 22.75,
-    "Indianapolis Colts": 19.75
-   }
-  },
-  {
-   "gameId": "484c491dc1dee090d740ba077b7d9709",
-   "home": "Las Vegas Raiders",
-   "away": "Los Angeles Chargers",
-   "commenceTime": "2026-12-13T21:05:00Z",
-   "total": 43.5,
-   "homeSpread": -3,
-   "teamTotals": {
-    "Las Vegas Raiders": 23.25,
-    "Los Angeles Chargers": 20.25
-   }
-  },
-  {
-   "gameId": "6174916c7e2df8d1b80a88cfbd259d44",
-   "home": "San Francisco 49ers",
-   "away": "Los Angeles Rams",
-   "commenceTime": "2026-12-13T21:25:00Z",
-   "total": 46.5,
-   "homeSpread": -6,
-   "teamTotals": {
-    "San Francisco 49ers": 26.25,
-    "Los Angeles Rams": 20.25
-   }
-  },
-  {
-   "gameId": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
-   "home": "Seattle Seahawks",
-   "away": "New York Giants",
-   "commenceTime": "2026-12-13T21:25:00Z",
-   "total": 40,
-   "homeSpread": -8,
-   "teamTotals": {
-    "Seattle Seahawks": 24,
-    "New York Giants": 16
-   }
-  },
-  {
-   "gameId": "c4877c048defcb80e0ab37c0688f37f6",
-   "home": "Green Bay Packers",
-   "away": "Buffalo Bills",
-   "commenceTime": "2026-12-14T01:20:00Z",
-   "total": 50.5,
-   "homeSpread": 2.5,
-   "teamTotals": {
-    "Green Bay Packers": 24,
-    "Buffalo Bills": 26.5
-   }
-  },
-  {
    "gameId": "690e2ee2ed5f0875f7cbaecdc51373f5",
    "home": "Jacksonville Jaguars",
    "away": "Pittsburgh Steelers",
    "commenceTime": "2026-12-15T01:15:00Z",
-   "total": 38.5,
-   "homeSpread": -6.5,
+   "total": 37.5,
+   "homeSpread": -6,
    "teamTotals": {
-    "Jacksonville Jaguars": 22.5,
-    "Pittsburgh Steelers": 16
+    "Jacksonville Jaguars": 21.75,
+    "Pittsburgh Steelers": 15.75
    }
   },
   {
@@ -177,15 +21,323 @@
    "home": "Los Angeles Chargers",
    "away": "San Francisco 49ers",
    "commenceTime": "2026-12-18T01:15:00Z",
-   "total": 46.5,
-   "homeSpread": 13.5,
+   "total": 47.5,
+   "homeSpread": 12.5,
    "teamTotals": {
-    "Los Angeles Chargers": 16.5,
+    "Los Angeles Chargers": 17.5,
     "San Francisco 49ers": 30
+   }
+  },
+  {
+   "gameId": "171aba127aaad3dcbe32a02fc194eb32",
+   "home": "Philadelphia Eagles",
+   "away": "Seattle Seahawks",
+   "commenceTime": "2026-12-19T22:00:00Z",
+   "total": 39,
+   "homeSpread": 10,
+   "teamTotals": {
+    "Philadelphia Eagles": 14.5,
+    "Seattle Seahawks": 24.5
+   }
+  },
+  {
+   "gameId": "784568b1df055bf7eb8780c110d5e910",
+   "home": "Buffalo Bills",
+   "away": "Chicago Bears",
+   "commenceTime": "2026-12-20T01:20:00Z",
+   "total": 53.25,
+   "homeSpread": -2.5,
+   "teamTotals": {
+    "Buffalo Bills": 27.875,
+    "Chicago Bears": 25.375
+   }
+  },
+  {
+   "gameId": "5931eee49f5f2656a5344e1388a68816",
+   "home": "Washington Commanders",
+   "away": "Atlanta Falcons",
+   "commenceTime": "2026-12-20T18:00:00Z",
+   "total": 40.5,
+   "homeSpread": -6,
+   "teamTotals": {
+    "Washington Commanders": 23.25,
+    "Atlanta Falcons": 17.25
+   }
+  },
+  {
+   "gameId": "2f4b1899c1c278947920e0254b682d90",
+   "home": "Pittsburgh Steelers",
+   "away": "Baltimore Ravens",
+   "commenceTime": "2026-12-20T18:00:00Z",
+   "total": 39.5,
+   "homeSpread": -3,
+   "teamTotals": {
+    "Pittsburgh Steelers": 21.25,
+    "Baltimore Ravens": 18.25
+   }
+  },
+  {
+   "gameId": "000fc688beb4fc004ecdad115d9adb1c",
+   "home": "Carolina Panthers",
+   "away": "Cincinnati Bengals",
+   "commenceTime": "2026-12-20T18:00:00Z",
+   "total": 53,
+   "homeSpread": 3.5,
+   "teamTotals": {
+    "Carolina Panthers": 24.75,
+    "Cincinnati Bengals": 28.25
+   }
+  },
+  {
+   "gameId": "1cb23c83ae4af84cffcdae6b31d06e83",
+   "home": "New York Giants",
+   "away": "Cleveland Browns",
+   "commenceTime": "2026-12-20T18:00:00Z",
+   "total": 38.5,
+   "homeSpread": -2.5,
+   "teamTotals": {
+    "New York Giants": 20.5,
+    "Cleveland Browns": 18
+   }
+  },
+  {
+   "gameId": "99719df35bc2efdcc72096f865ed8841",
+   "home": "Green Bay Packers",
+   "away": "Miami Dolphins",
+   "commenceTime": "2026-12-20T18:00:00Z",
+   "total": 42.5,
+   "homeSpread": -13.75,
+   "teamTotals": {
+    "Green Bay Packers": 28.125,
+    "Miami Dolphins": 14.375
+   }
+  },
+  {
+   "gameId": "29211b6e78461220a2833184233f70e5",
+   "home": "Houston Texans",
+   "away": "Jacksonville Jaguars",
+   "commenceTime": "2026-12-20T18:00:00Z",
+   "total": 47.5,
+   "homeSpread": 2.5,
+   "teamTotals": {
+    "Houston Texans": 22.5,
+    "Jacksonville Jaguars": 25
+   }
+  },
+  {
+   "gameId": "3b696c07ff6a1ef461d023a73db17584",
+   "home": "Tennessee Titans",
+   "away": "Indianapolis Colts",
+   "commenceTime": "2026-12-20T18:00:00Z",
+   "total": 47.5,
+   "homeSpread": -1,
+   "teamTotals": {
+    "Tennessee Titans": 24.25,
+    "Indianapolis Colts": 23.25
+   }
+  },
+  {
+   "gameId": "e15a91cebf3480ff0b93b4fbacb09797",
+   "home": "Tampa Bay Buccaneers",
+   "away": "New Orleans Saints",
+   "commenceTime": "2026-12-20T18:00:00Z",
+   "total": 44.5,
+   "homeSpread": -6.5,
+   "teamTotals": {
+    "Tampa Bay Buccaneers": 25.5,
+    "New Orleans Saints": 19
+   }
+  },
+  {
+   "gameId": "d8cd12e7684fa2aa39f5b188ef6e62e0",
+   "home": "Arizona Cardinals",
+   "away": "New York Jets",
+   "commenceTime": "2026-12-20T21:05:00Z",
+   "total": 45.5,
+   "homeSpread": 3.25,
+   "teamTotals": {
+    "Arizona Cardinals": 21.125,
+    "New York Jets": 24.375
+   }
+  },
+  {
+   "gameId": "77396e9d565860fbfd05779028223a8a",
+   "home": "Los Angeles Rams",
+   "away": "Dallas Cowboys",
+   "commenceTime": "2026-12-20T21:25:00Z",
+   "total": 51.5,
+   "homeSpread": -5,
+   "teamTotals": {
+    "Los Angeles Rams": 28.25,
+    "Dallas Cowboys": 23.25
+   }
+  },
+  {
+   "gameId": "9f507007b9c0a7082c1471a5fa841336",
+   "home": "Las Vegas Raiders",
+   "away": "Denver Broncos",
+   "commenceTime": "2026-12-20T21:25:00Z",
+   "total": 44,
+   "homeSpread": 5.5,
+   "teamTotals": {
+    "Las Vegas Raiders": 19.25,
+    "Denver Broncos": 24.75
+   }
+  },
+  {
+   "gameId": "b34897a0368d570291d44e176c0c2331",
+   "home": "Minnesota Vikings",
+   "away": "Detroit Lions",
+   "commenceTime": "2026-12-21T01:20:00Z",
+   "total": 46.5,
+   "homeSpread": -3.5,
+   "teamTotals": {
+    "Minnesota Vikings": 25,
+    "Detroit Lions": 21.5
+   }
+  },
+  {
+   "gameId": "b2759105c27a25289ea1938f290c50fd",
+   "home": "Kansas City Chiefs",
+   "away": "New England Patriots",
+   "commenceTime": "2026-12-22T01:15:00Z",
+   "total": 39,
+   "homeSpread": -10.5,
+   "teamTotals": {
+    "Kansas City Chiefs": 24.75,
+    "New England Patriots": 14.25
    }
   }
  ],
- "legCount": 0,
+ "legCount": 135,
  "tickets": [],
- "stacks": []
+ "stacks": [
+  {
+   "legs": [
+    {
+     "playerId": "brian thomas",
+     "playerName": "Brian Thomas Jr",
+     "position": "WR",
+     "team": null,
+     "gameId": "690e2ee2ed5f0875f7cbaecdc51373f5",
+     "marketKey": "player_reception_yds",
+     "stat": "recYards",
+     "label": "receiving yards",
+     "line": 14.5,
+     "americanOdds": -114,
+     "oppositeAmericanOdds": -117,
+     "book": "BetRivers",
+     "modelProbability": 0.6161234434988501,
+     "fairProbability": 0.4969864995178399,
+     "edge": 11.913694398101015,
+     "description": "Brian Thomas Jr over 14.5 receiving yards"
+    },
+    {
+     "playerId": "germie bernard",
+     "playerName": "Germie Bernard",
+     "position": "WR",
+     "team": null,
+     "gameId": "690e2ee2ed5f0875f7cbaecdc51373f5",
+     "marketKey": "player_reception_yds",
+     "stat": "recYards",
+     "label": "receiving yards",
+     "line": 19.5,
+     "americanOdds": -112,
+     "oppositeAmericanOdds": -120,
+     "book": "BetRivers",
+     "modelProbability": 0.6034559613872195,
+     "fairProbability": 0.4920127795527157,
+     "edge": 11.144318183450375,
+     "description": "Germie Bernard over 19.5 receiving yards"
+    },
+    {
+     "playerId": "pat freiermuth",
+     "playerName": "Pat Freiermuth",
+     "position": "WR",
+     "team": null,
+     "gameId": "690e2ee2ed5f0875f7cbaecdc51373f5",
+     "marketKey": "player_reception_yds",
+     "stat": "recYards",
+     "label": "receiving yards",
+     "line": 20.5,
+     "americanOdds": -113,
+     "oppositeAmericanOdds": -111,
+     "book": "DraftKings",
+     "modelProbability": 0.6065576228475651,
+     "fairProbability": 0.5021058838394474,
+     "edge": 10.445173900811767,
+     "description": "Pat Freiermuth over 20.5 receiving yards"
+    },
+    {
+     "playerId": "mason rudolph",
+     "playerName": "Mason Rudolph",
+     "position": "QB",
+     "team": null,
+     "gameId": "690e2ee2ed5f0875f7cbaecdc51373f5",
+     "marketKey": "player_pass_yds",
+     "stat": "passYards",
+     "label": "passing yards",
+     "line": 172.5,
+     "americanOdds": -115,
+     "oppositeAmericanOdds": -115,
+     "book": "BetRivers",
+     "modelProbability": 0.57757541832737,
+     "fairProbability": 0.5,
+     "edge": 7.757541832737003,
+     "description": "Mason Rudolph over 172.5 passing yards"
+    },
+    {
+     "playerId": "robert tonyan",
+     "playerName": "Robert Tonyan",
+     "position": "FLEX",
+     "team": null,
+     "gameId": "690e2ee2ed5f0875f7cbaecdc51373f5",
+     "marketKey": "player_anytime_td",
+     "stat": "anytimeTd",
+     "label": "to score a TD",
+     "line": null,
+     "americanOdds": 3500,
+     "oppositeAmericanOdds": null,
+     "book": "DraftKings",
+     "modelProbability": 0.024184589806401695,
+     "fairProbability": null,
+     "edge": null,
+     "description": "Robert Tonyan to score a TD"
+    },
+    {
+     "playerId": "tanner koziol",
+     "playerName": "Tanner Koziol",
+     "position": "FLEX",
+     "team": null,
+     "gameId": "690e2ee2ed5f0875f7cbaecdc51373f5",
+     "marketKey": "player_anytime_td",
+     "stat": "anytimeTd",
+     "label": "to score a TD",
+     "line": null,
+     "americanOdds": 2000,
+     "oppositeAmericanOdds": null,
+     "book": "BetMGM",
+     "modelProbability": 0.041459296810974336,
+     "fairProbability": null,
+     "edge": null,
+     "description": "Tanner Koziol to score a TD"
+    }
+   ],
+   "decimal": 9466.51953180373,
+   "americanOdds": 946552,
+   "stake": 5,
+   "payout": 47332.59765901865,
+   "profit": 47327.59765901865,
+   "independentProbability": 0.00013060347721502989,
+   "correlationAdjustment": 2.4705880797371624,
+   "probability": 0.00032266739397967696,
+   "adjustedProbability": 0.00020876263642392187,
+   "expectedValue": 4.881277876089484,
+   "rawExpectedValue": 1.181801839887819,
+   "band": "long",
+   "style": "stack",
+   "gameCount": 1,
+   "note": "Correlated stack — these legs tend to hit together."
+  }
+ ]
 }
