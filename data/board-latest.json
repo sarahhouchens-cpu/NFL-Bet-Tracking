@@ -1,31 +1,19 @@
 {
- "generatedAt": "2026-12-14T05:30:36.578Z",
+ "generatedAt": "2026-12-15T15:55:35.787Z",
  "demo": false,
  "stake": 5,
  "minPayout": 100,
  "games": [
   {
-   "gameId": "690e2ee2ed5f0875f7cbaecdc51373f5",
-   "home": "Jacksonville Jaguars",
-   "away": "Pittsburgh Steelers",
-   "commenceTime": "2026-12-15T01:15:00Z",
-   "total": 37.5,
-   "homeSpread": -6,
-   "teamTotals": {
-    "Jacksonville Jaguars": 21.75,
-    "Pittsburgh Steelers": 15.75
-   }
-  },
-  {
    "gameId": "790af233087803c297861901ffa271d7",
    "home": "Los Angeles Chargers",
    "away": "San Francisco 49ers",
    "commenceTime": "2026-12-18T01:15:00Z",
-   "total": 47.5,
-   "homeSpread": 12.5,
+   "total": 50.5,
+   "homeSpread": 11,
    "teamTotals": {
-    "Los Angeles Chargers": 17.5,
-    "San Francisco 49ers": 30
+    "Los Angeles Chargers": 19.75,
+    "San Francisco 49ers": 30.75
    }
   },
   {
@@ -33,11 +21,11 @@
    "home": "Philadelphia Eagles",
    "away": "Seattle Seahawks",
    "commenceTime": "2026-12-19T22:00:00Z",
-   "total": 39,
-   "homeSpread": 10,
+   "total": 39.5,
+   "homeSpread": 11.5,
    "teamTotals": {
-    "Philadelphia Eagles": 14.5,
-    "Seattle Seahawks": 24.5
+    "Philadelphia Eagles": 14,
+    "Seattle Seahawks": 25.5
    }
   },
   {
@@ -45,11 +33,11 @@
    "home": "Buffalo Bills",
    "away": "Chicago Bears",
    "commenceTime": "2026-12-20T01:20:00Z",
-   "total": 53.25,
+   "total": 56.5,
    "homeSpread": -2.5,
    "teamTotals": {
-    "Buffalo Bills": 27.875,
-    "Chicago Bears": 25.375
+    "Buffalo Bills": 29.5,
+    "Chicago Bears": 27
    }
   },
   {
@@ -57,11 +45,11 @@
    "home": "Washington Commanders",
    "away": "Atlanta Falcons",
    "commenceTime": "2026-12-20T18:00:00Z",
-   "total": 40.5,
-   "homeSpread": -6,
+   "total": 41.5,
+   "homeSpread": -5.5,
    "teamTotals": {
-    "Washington Commanders": 23.25,
-    "Atlanta Falcons": 17.25
+    "Washington Commanders": 23.5,
+    "Atlanta Falcons": 18
    }
   },
   {
@@ -69,10 +57,10 @@
    "home": "Pittsburgh Steelers",
    "away": "Baltimore Ravens",
    "commenceTime": "2026-12-20T18:00:00Z",
-   "total": 39.5,
-   "homeSpread": -3,
+   "total": 39,
+   "homeSpread": -2.5,
    "teamTotals": {
-    "Pittsburgh Steelers": 21.25,
+    "Pittsburgh Steelers": 20.75,
     "Baltimore Ravens": 18.25
    }
   },
@@ -81,11 +69,11 @@
    "home": "Carolina Panthers",
    "away": "Cincinnati Bengals",
    "commenceTime": "2026-12-20T18:00:00Z",
-   "total": 53,
+   "total": 56,
    "homeSpread": 3.5,
    "teamTotals": {
-    "Carolina Panthers": 24.75,
-    "Cincinnati Bengals": 28.25
+    "Carolina Panthers": 26.25,
+    "Cincinnati Bengals": 29.75
    }
   },
   {
@@ -93,11 +81,11 @@
    "home": "New York Giants",
    "away": "Cleveland Browns",
    "commenceTime": "2026-12-20T18:00:00Z",
-   "total": 38.5,
-   "homeSpread": -2.5,
+   "total": 39.5,
+   "homeSpread": -3,
    "teamTotals": {
-    "New York Giants": 20.5,
-    "Cleveland Browns": 18
+    "New York Giants": 21.25,
+    "Cleveland Browns": 18.25
    }
   },
   {
@@ -105,11 +93,11 @@
    "home": "Green Bay Packers",
    "away": "Miami Dolphins",
    "commenceTime": "2026-12-20T18:00:00Z",
-   "total": 42.5,
-   "homeSpread": -13.75,
+   "total": 43.5,
+   "homeSpread": -13.5,
    "teamTotals": {
-    "Green Bay Packers": 28.125,
-    "Miami Dolphins": 14.375
+    "Green Bay Packers": 28.5,
+    "Miami Dolphins": 15
    }
   },
   {
@@ -117,11 +105,11 @@
    "home": "Houston Texans",
    "away": "Jacksonville Jaguars",
    "commenceTime": "2026-12-20T18:00:00Z",
-   "total": 47.5,
-   "homeSpread": 2.5,
+   "total": 42.5,
+   "homeSpread": -3.5,
    "teamTotals": {
-    "Houston Texans": 22.5,
-    "Jacksonville Jaguars": 25
+    "Houston Texans": 23,
+    "Jacksonville Jaguars": 19.5
    }
   },
   {
@@ -129,11 +117,11 @@
    "home": "Tennessee Titans",
    "away": "Indianapolis Colts",
    "commenceTime": "2026-12-20T18:00:00Z",
-   "total": 47.5,
-   "homeSpread": -1,
+   "total": 48,
+   "homeSpread": 0,
    "teamTotals": {
-    "Tennessee Titans": 24.25,
-    "Indianapolis Colts": 23.25
+    "Tennessee Titans": 24,
+    "Indianapolis Colts": 24
    }
   },
   {
@@ -141,11 +129,11 @@
    "home": "Tampa Bay Buccaneers",
    "away": "New Orleans Saints",
    "commenceTime": "2026-12-20T18:00:00Z",
-   "total": 44.5,
+   "total": 43,
    "homeSpread": -6.5,
    "teamTotals": {
-    "Tampa Bay Buccaneers": 25.5,
-    "New Orleans Saints": 19
+    "Tampa Bay Buccaneers": 24.75,
+    "New Orleans Saints": 18.25
    }
   },
   {
@@ -153,11 +141,11 @@
    "home": "Arizona Cardinals",
    "away": "New York Jets",
    "commenceTime": "2026-12-20T21:05:00Z",
-   "total": 45.5,
-   "homeSpread": 3.25,
+   "total": 43.5,
+   "homeSpread": 3.5,
    "teamTotals": {
-    "Arizona Cardinals": 21.125,
-    "New York Jets": 24.375
+    "Arizona Cardinals": 20,
+    "New York Jets": 23.5
    }
   },
   {
@@ -166,10 +154,10 @@
    "away": "Dallas Cowboys",
    "commenceTime": "2026-12-20T21:25:00Z",
    "total": 51.5,
-   "homeSpread": -5,
+   "homeSpread": -3.5,
    "teamTotals": {
-    "Los Angeles Rams": 28.25,
-    "Dallas Cowboys": 23.25
+    "Los Angeles Rams": 27.5,
+    "Dallas Cowboys": 24
    }
   },
   {
@@ -177,11 +165,11 @@
    "home": "Las Vegas Raiders",
    "away": "Denver Broncos",
    "commenceTime": "2026-12-20T21:25:00Z",
-   "total": 44,
-   "homeSpread": 5.5,
+   "total": 45,
+   "homeSpread": 6.5,
    "teamTotals": {
     "Las Vegas Raiders": 19.25,
-    "Denver Broncos": 24.75
+    "Denver Broncos": 25.75
    }
   },
   {
@@ -189,11 +177,11 @@
    "home": "Minnesota Vikings",
    "away": "Detroit Lions",
    "commenceTime": "2026-12-21T01:20:00Z",
-   "total": 46.5,
+   "total": 45.5,
    "homeSpread": -3.5,
    "teamTotals": {
-    "Minnesota Vikings": 25,
-    "Detroit Lions": 21.5
+    "Minnesota Vikings": 24.5,
+    "Detroit Lions": 21
    }
   },
   {
@@ -201,143 +189,15 @@
    "home": "Kansas City Chiefs",
    "away": "New England Patriots",
    "commenceTime": "2026-12-22T01:15:00Z",
-   "total": 39,
+   "total": 38.75,
    "homeSpread": -10.5,
    "teamTotals": {
-    "Kansas City Chiefs": 24.75,
-    "New England Patriots": 14.25
+    "Kansas City Chiefs": 24.625,
+    "New England Patriots": 14.125
    }
   }
  ],
- "legCount": 135,
+ "legCount": 0,
  "tickets": [],
- "stacks": [
-  {
-   "legs": [
-    {
-     "playerId": "brian thomas",
-     "playerName": "Brian Thomas Jr",
-     "position": "WR",
-     "team": null,
-     "gameId": "690e2ee2ed5f0875f7cbaecdc51373f5",
-     "marketKey": "player_reception_yds",
-     "stat": "recYards",
-     "label": "receiving yards",
-     "line": 14.5,
-     "americanOdds": -114,
-     "oppositeAmericanOdds": -117,
-     "book": "BetRivers",
-     "modelProbability": 0.6161234434988501,
-     "fairProbability": 0.4969864995178399,
-     "edge": 11.913694398101015,
-     "description": "Brian Thomas Jr over 14.5 receiving yards"
-    },
-    {
-     "playerId": "germie bernard",
-     "playerName": "Germie Bernard",
-     "position": "WR",
-     "team": null,
-     "gameId": "690e2ee2ed5f0875f7cbaecdc51373f5",
-     "marketKey": "player_reception_yds",
-     "stat": "recYards",
-     "label": "receiving yards",
-     "line": 19.5,
-     "americanOdds": -112,
-     "oppositeAmericanOdds": -120,
-     "book": "BetRivers",
-     "modelProbability": 0.6034559613872195,
-     "fairProbability": 0.4920127795527157,
-     "edge": 11.144318183450375,
-     "description": "Germie Bernard over 19.5 receiving yards"
-    },
-    {
-     "playerId": "pat freiermuth",
-     "playerName": "Pat Freiermuth",
-     "position": "WR",
-     "team": null,
-     "gameId": "690e2ee2ed5f0875f7cbaecdc51373f5",
-     "marketKey": "player_reception_yds",
-     "stat": "recYards",
-     "label": "receiving yards",
-     "line": 20.5,
-     "americanOdds": -113,
-     "oppositeAmericanOdds": -111,
-     "book": "DraftKings",
-     "modelProbability": 0.6065576228475651,
-     "fairProbability": 0.5021058838394474,
-     "edge": 10.445173900811767,
-     "description": "Pat Freiermuth over 20.5 receiving yards"
-    },
-    {
-     "playerId": "mason rudolph",
-     "playerName": "Mason Rudolph",
-     "position": "QB",
-     "team": null,
-     "gameId": "690e2ee2ed5f0875f7cbaecdc51373f5",
-     "marketKey": "player_pass_yds",
-     "stat": "passYards",
-     "label": "passing yards",
-     "line": 172.5,
-     "americanOdds": -115,
-     "oppositeAmericanOdds": -115,
-     "book": "BetRivers",
-     "modelProbability": 0.57757541832737,
-     "fairProbability": 0.5,
-     "edge": 7.757541832737003,
-     "description": "Mason Rudolph over 172.5 passing yards"
-    },
-    {
-     "playerId": "robert tonyan",
-     "playerName": "Robert Tonyan",
-     "position": "FLEX",
-     "team": null,
-     "gameId": "690e2ee2ed5f0875f7cbaecdc51373f5",
-     "marketKey": "player_anytime_td",
-     "stat": "anytimeTd",
-     "label": "to score a TD",
-     "line": null,
-     "americanOdds": 3500,
-     "oppositeAmericanOdds": null,
-     "book": "DraftKings",
-     "modelProbability": 0.024184589806401695,
-     "fairProbability": null,
-     "edge": null,
-     "description": "Robert Tonyan to score a TD"
-    },
-    {
-     "playerId": "tanner koziol",
-     "playerName": "Tanner Koziol",
-     "position": "FLEX",
-     "team": null,
-     "gameId": "690e2ee2ed5f0875f7cbaecdc51373f5",
-     "marketKey": "player_anytime_td",
-     "stat": "anytimeTd",
-     "label": "to score a TD",
-     "line": null,
-     "americanOdds": 2000,
-     "oppositeAmericanOdds": null,
-     "book": "BetMGM",
-     "modelProbability": 0.041459296810974336,
-     "fairProbability": null,
-     "edge": null,
-     "description": "Tanner Koziol to score a TD"
-    }
-   ],
-   "decimal": 9466.51953180373,
-   "americanOdds": 946552,
-   "stake": 5,
-   "payout": 47332.59765901865,
-   "profit": 47327.59765901865,
-   "independentProbability": 0.00013060347721502989,
-   "correlationAdjustment": 2.4705880797371624,
-   "probability": 0.00032266739397967696,
-   "adjustedProbability": 0.00020876263642392187,
-   "expectedValue": 4.881277876089484,
-   "rawExpectedValue": 1.181801839887819,
-   "band": "long",
-   "style": "stack",
-   "gameCount": 1,
-   "note": "Correlated stack — these legs tend to hit together."
-  }
- ]
+ "stacks": []
 }
