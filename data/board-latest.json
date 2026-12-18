@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T15:55:35.787Z",
+ "generatedAt": "2026-12-18T01:08:12.668Z",
  "demo": false,
  "stake": 5,
  "minPayout": 100,
@@ -10,10 +10,10 @@
    "away": "San Francisco 49ers",
    "commenceTime": "2026-12-18T01:15:00Z",
    "total": 50.5,
-   "homeSpread": 11,
+   "homeSpread": 9.5,
    "teamTotals": {
-    "Los Angeles Chargers": 19.75,
-    "San Francisco 49ers": 30.75
+    "Los Angeles Chargers": 20.5,
+    "San Francisco 49ers": 30
    }
   },
   {
@@ -21,11 +21,11 @@
    "home": "Philadelphia Eagles",
    "away": "Seattle Seahawks",
    "commenceTime": "2026-12-19T22:00:00Z",
-   "total": 39.5,
+   "total": 39,
    "homeSpread": 11.5,
    "teamTotals": {
-    "Philadelphia Eagles": 14,
-    "Seattle Seahawks": 25.5
+    "Philadelphia Eagles": 13.75,
+    "Seattle Seahawks": 25.25
    }
   },
   {
@@ -34,10 +34,10 @@
    "away": "Chicago Bears",
    "commenceTime": "2026-12-20T01:20:00Z",
    "total": 56.5,
-   "homeSpread": -2.5,
+   "homeSpread": -3,
    "teamTotals": {
-    "Buffalo Bills": 29.5,
-    "Chicago Bears": 27
+    "Buffalo Bills": 29.75,
+    "Chicago Bears": 26.75
    }
   },
   {
@@ -57,11 +57,11 @@
    "home": "Pittsburgh Steelers",
    "away": "Baltimore Ravens",
    "commenceTime": "2026-12-20T18:00:00Z",
-   "total": 39,
+   "total": 39.5,
    "homeSpread": -2.5,
    "teamTotals": {
-    "Pittsburgh Steelers": 20.75,
-    "Baltimore Ravens": 18.25
+    "Pittsburgh Steelers": 21,
+    "Baltimore Ravens": 18.5
    }
   },
   {
@@ -81,11 +81,11 @@
    "home": "New York Giants",
    "away": "Cleveland Browns",
    "commenceTime": "2026-12-20T18:00:00Z",
-   "total": 39.5,
+   "total": 41.5,
    "homeSpread": -3,
    "teamTotals": {
-    "New York Giants": 21.25,
-    "Cleveland Browns": 18.25
+    "New York Giants": 22.25,
+    "Cleveland Browns": 19.25
    }
   },
   {
@@ -93,11 +93,11 @@
    "home": "Green Bay Packers",
    "away": "Miami Dolphins",
    "commenceTime": "2026-12-20T18:00:00Z",
-   "total": 43.5,
+   "total": 42.5,
    "homeSpread": -13.5,
    "teamTotals": {
-    "Green Bay Packers": 28.5,
-    "Miami Dolphins": 15
+    "Green Bay Packers": 28,
+    "Miami Dolphins": 14.5
    }
   },
   {
@@ -105,11 +105,11 @@
    "home": "Houston Texans",
    "away": "Jacksonville Jaguars",
    "commenceTime": "2026-12-20T18:00:00Z",
-   "total": 42.5,
-   "homeSpread": -3.5,
+   "total": 41.5,
+   "homeSpread": -3,
    "teamTotals": {
-    "Houston Texans": 23,
-    "Jacksonville Jaguars": 19.5
+    "Houston Texans": 22.25,
+    "Jacksonville Jaguars": 19.25
    }
   },
   {
@@ -118,10 +118,10 @@
    "away": "Indianapolis Colts",
    "commenceTime": "2026-12-20T18:00:00Z",
    "total": 48,
-   "homeSpread": 0,
+   "homeSpread": 1,
    "teamTotals": {
-    "Tennessee Titans": 24,
-    "Indianapolis Colts": 24
+    "Tennessee Titans": 23.5,
+    "Indianapolis Colts": 24.5
    }
   },
   {
@@ -129,11 +129,11 @@
    "home": "Tampa Bay Buccaneers",
    "away": "New Orleans Saints",
    "commenceTime": "2026-12-20T18:00:00Z",
-   "total": 43,
+   "total": 42.5,
    "homeSpread": -6.5,
    "teamTotals": {
-    "Tampa Bay Buccaneers": 24.75,
-    "New Orleans Saints": 18.25
+    "Tampa Bay Buccaneers": 24.5,
+    "New Orleans Saints": 18
    }
   },
   {
@@ -141,11 +141,11 @@
    "home": "Arizona Cardinals",
    "away": "New York Jets",
    "commenceTime": "2026-12-20T21:05:00Z",
-   "total": 43.5,
-   "homeSpread": 3.5,
+   "total": 43,
+   "homeSpread": 5.5,
    "teamTotals": {
-    "Arizona Cardinals": 20,
-    "New York Jets": 23.5
+    "Arizona Cardinals": 18.75,
+    "New York Jets": 24.25
    }
   },
   {
@@ -166,10 +166,10 @@
    "away": "Denver Broncos",
    "commenceTime": "2026-12-20T21:25:00Z",
    "total": 45,
-   "homeSpread": 6.5,
+   "homeSpread": 7,
    "teamTotals": {
-    "Las Vegas Raiders": 19.25,
-    "Denver Broncos": 25.75
+    "Las Vegas Raiders": 19,
+    "Denver Broncos": 26
    }
   },
   {
@@ -177,11 +177,11 @@
    "home": "Minnesota Vikings",
    "away": "Detroit Lions",
    "commenceTime": "2026-12-21T01:20:00Z",
-   "total": 45.5,
-   "homeSpread": -3.5,
+   "total": 45,
+   "homeSpread": -4.5,
    "teamTotals": {
-    "Minnesota Vikings": 24.5,
-    "Detroit Lions": 21
+    "Minnesota Vikings": 24.75,
+    "Detroit Lions": 20.25
    }
   },
   {
@@ -189,15 +189,161 @@
    "home": "Kansas City Chiefs",
    "away": "New England Patriots",
    "commenceTime": "2026-12-22T01:15:00Z",
-   "total": 38.75,
+   "total": 37.5,
    "homeSpread": -10.5,
    "teamTotals": {
-    "Kansas City Chiefs": 24.625,
-    "New England Patriots": 14.125
+    "Kansas City Chiefs": 24,
+    "New England Patriots": 13.5
+   }
+  },
+  {
+   "gameId": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "home": "Philadelphia Eagles",
+   "away": "Houston Texans",
+   "commenceTime": "2026-12-25T01:15:00Z",
+   "total": 40.75,
+   "homeSpread": 6.5,
+   "teamTotals": {
+    "Philadelphia Eagles": 17.125,
+    "Houston Texans": 23.625
+   }
+  },
+  {
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "home": "Chicago Bears",
+   "away": "Green Bay Packers",
+   "commenceTime": "2026-12-25T18:00:00Z",
+   "total": 49,
+   "homeSpread": -4.5,
+   "teamTotals": {
+    "Chicago Bears": 26.75,
+    "Green Bay Packers": 22.25
+   }
+  },
+  {
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "home": "Denver Broncos",
+   "away": "Buffalo Bills",
+   "commenceTime": "2026-12-25T21:30:00Z",
+   "total": 47.5,
+   "homeSpread": 2.5,
+   "teamTotals": {
+    "Denver Broncos": 22.5,
+    "Buffalo Bills": 25
    }
   }
  ],
- "legCount": 0,
+ "legCount": 165,
  "tickets": [],
- "stacks": []
+ "stacks": [
+  {
+   "legs": [
+    {
+     "playerId": "david njoku",
+     "playerName": "David Njoku",
+     "position": "WR",
+     "team": null,
+     "gameId": "790af233087803c297861901ffa271d7",
+     "marketKey": "player_reception_yds",
+     "stat": "recYards",
+     "label": "receiving yards",
+     "line": 21.5,
+     "americanOdds": -110,
+     "oppositeAmericanOdds": -114,
+     "book": "DraftKings",
+     "modelProbability": 0.6127811086319068,
+     "fairProbability": 0.495787700084246,
+     "edge": 11.699340854766083,
+     "description": "David Njoku over 21.5 receiving yards"
+    },
+    {
+     "playerId": "kyle juszczyk",
+     "playerName": "Kyle Juszczyk",
+     "position": "WR",
+     "team": null,
+     "gameId": "790af233087803c297861901ffa271d7",
+     "marketKey": "player_reception_yds",
+     "stat": "recYards",
+     "label": "receiving yards",
+     "line": 5.5,
+     "americanOdds": -109,
+     "oppositeAmericanOdds": -116,
+     "book": "DraftKings",
+     "modelProbability": 0.5770740361706055,
+     "fairProbability": 0.4926759856030803,
+     "edge": 8.439805056752519,
+     "description": "Kyle Juszczyk over 5.5 receiving yards"
+    },
+    {
+     "playerId": "oronde gadsden",
+     "playerName": "Oronde Gadsden II",
+     "position": "WR",
+     "team": null,
+     "gameId": "790af233087803c297861901ffa271d7",
+     "marketKey": "player_reception_yds",
+     "stat": "recYards",
+     "label": "receiving yards",
+     "line": 7.5,
+     "americanOdds": -110,
+     "oppositeAmericanOdds": -114,
+     "book": "DraftKings",
+     "modelProbability": 0.5797277283225395,
+     "fairProbability": 0.495787700084246,
+     "edge": 8.39400282382935,
+     "description": "Oronde Gadsden II over 7.5 receiving yards"
+    },
+    {
+     "playerId": "brayden willis",
+     "playerName": "Brayden Willis",
+     "position": "FLEX",
+     "team": null,
+     "gameId": "790af233087803c297861901ffa271d7",
+     "marketKey": "player_anytime_td",
+     "stat": "anytimeTd",
+     "label": "to score a TD",
+     "line": null,
+     "americanOdds": 4000,
+     "oppositeAmericanOdds": null,
+     "book": "FanDuel",
+     "modelProbability": 0.022970309049383023,
+     "fairProbability": null,
+     "edge": null,
+     "description": "Brayden Willis to score a TD"
+    },
+    {
+     "playerId": "luke grimm",
+     "playerName": "Luke Grimm",
+     "position": "FLEX",
+     "team": null,
+     "gameId": "790af233087803c297861901ffa271d7",
+     "marketKey": "player_anytime_td",
+     "stat": "anytimeTd",
+     "label": "to score a TD",
+     "line": null,
+     "americanOdds": 4000,
+     "oppositeAmericanOdds": null,
+     "book": "FanDuel",
+     "modelProbability": 0.022970309049383023,
+     "fairProbability": null,
+     "edge": null,
+     "description": "Luke Grimm to score a TD"
+    }
+   ],
+   "decimal": 11747.371976647206,
+   "americanOdds": 1174637,
+   "stake": 5,
+   "payout": 58736.85988323603,
+   "profit": 58731.85988323603,
+   "independentProbability": 0.00010816696711982804,
+   "correlationAdjustment": 3.0016295393780528,
+   "probability": 0.0003246771636918104,
+   "adjustedProbability": 0.0002258741265577047,
+   "expectedValue": 8.267136922868223,
+   "rawExpectedValue": 1.353387991711938,
+   "band": "long",
+   "style": "stack",
+   "gameCount": 1,
+   "note": "Correlated stack — these legs tend to hit together."
+  }
+ ]
 }
