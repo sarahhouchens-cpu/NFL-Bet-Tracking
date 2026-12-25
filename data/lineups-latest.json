@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T03:00:47.626Z",
+ "generatedAt": "2026-12-25T02:02:24.813Z",
  "demo": false,
  "sites": {
   "draftkings": {
@@ -9,10 +9,6 @@
    "salarySource": "estimated",
    "slates": [],
    "skipped": [
-    {
-     "name": "Thursday Night: Texans at Eagles",
-     "reason": "too few players priced — props are not posted for these games yet"
-    },
     {
      "name": "Sunday Main",
      "reason": "too few players priced — props are not posted for these games yet"
@@ -27,6 +23,10 @@
     },
     {
      "name": "Monday Night: Giants at Lions",
+     "reason": "too few players priced — props are not posted for these games yet"
+    },
+    {
+     "name": "Thursday Night: Ravens at Bengals",
      "reason": "too few players priced — props are not posted for these games yet"
     }
    ]
@@ -39,10 +39,6 @@
    "slates": [],
    "skipped": [
     {
-     "name": "Thursday Night: Texans at Eagles",
-     "reason": "too few players priced — props are not posted for these games yet"
-    },
-    {
      "name": "Sunday Main",
      "reason": "too few players priced — props are not posted for these games yet"
     },
@@ -56,6 +52,10 @@
     },
     {
      "name": "Monday Night: Giants at Lions",
+     "reason": "too few players priced — props are not posted for these games yet"
+    },
+    {
+     "name": "Thursday Night: Ravens at Bengals",
      "reason": "too few players priced — props are not posted for these games yet"
     }
    ]

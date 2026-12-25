@@ -1,55 +1,2587 @@
 {
- "generatedAt": "2026-12-22T03:00:47.607Z",
+ "generatedAt": "2026-12-25T02:02:24.795Z",
  "players": [
   {
-   "playerName": "Philadelphia Eagles",
-   "playerId": "philadelphia eagles",
-   "position": "DST",
+   "playerName": "Josh Jacobs",
+   "playerId": "josh jacobs",
+   "position": "RB",
    "projection": {
-    "pointsAllowed": 22,
-    "sacks": 1.4949999999999999,
-    "takeaways": 0.9099999999999999,
-    "defensiveTds": 0.078
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 54.5,
+    "carries": 0,
+    "receptions": 2.730127284595252,
+    "recYards": 18.392786390339317,
+    "kickingPoints": 0,
+    "rushTds": 0.5838386274591407,
+    "recTds": 0.14595965686478518
    },
-   "points": 4.43,
-   "floor": -0.07,
-   "ceiling": 13.43,
-   "lines": [],
-   "gameId": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "team": "Philadelphia Eagles",
-   "opponent": "Houston Texans"
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0.04933088038209332,
+    "rec100": 5.738742814287434e-13
+   },
+   "anytimeTd": 0.5179937915071471,
+   "points": 14.55,
+   "floor": 5.89,
+   "ceiling": 22.13,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.5179937915071471,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": -135
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 18.5,
+     "probability": 0.49095295536791317,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -111
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 2.5,
+     "probability": 0.5877731974799719,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -165
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 56.5,
+     "probability": 0.5021058838394474,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 17.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 3.5,
+     "probability": 0.3831317764804003,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": 144
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 54.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 58.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 20.5,
+     "probability": 0.4949766918501849,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 53.5,
+     "probability": 0.4939310568053083,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -112
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 46.5,
+     "probability": 0.6333530455351862,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -210
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 51.5,
+     "probability": 0.5633187772925765,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -150
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 61.5,
+     "probability": 0.43668122270742354,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 115
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 66.5,
+     "probability": 0.375,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 150
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
   },
   {
-   "playerName": "Houston Texans",
-   "playerId": "houston texans",
-   "position": "DST",
+   "playerName": "D'Andre Swift",
+   "playerId": "dandre swift",
+   "position": "RB",
    "projection": {
-    "pointsAllowed": 15,
-    "sacks": 3.105,
-    "takeaways": 1.89,
-    "defensiveTds": 0.162
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 46.5,
+    "carries": 0,
+    "receptions": 2.3979352593018435,
+    "recYards": 16.245354333429145,
+    "kickingPoints": 0,
+    "rushTds": 0.4349436206427026,
+    "recTds": 0.10873590516067565
    },
-   "points": 10.21,
-   "floor": 5.71,
-   "ceiling": 19.21,
-   "lines": [],
-   "gameId": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "team": "Houston Texans",
-   "opponent": "Philadelphia Eagles"
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0.01131657234966399,
+    "rec100": 0
+   },
+   "anytimeTd": 0.41939204480337483,
+   "points": 11.97,
+   "floor": 5.1,
+   "ceiling": 19.69,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.41939204480337483,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 16.5,
+     "probability": 0.495787700084246,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -110
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 2.5,
+     "probability": 0.4554079696394688,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": 105
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 48.5,
+     "probability": 0.5021058838394474,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 15.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 46.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 47.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 17.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 45.5,
+     "probability": 0.5040451438048622,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -117
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 38.5,
+     "probability": 0.6456256921373201,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -220
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 43.5,
+     "probability": 0.5751633986928104,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -160
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 53.5,
+     "probability": 0.43668122270742354,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 115
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 58.5,
+     "probability": 0.36664695446481377,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 155
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Christian Watson",
+   "playerId": "christian watson",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 4.7283346760353,
+    "recYards": 69.18125503513238,
+    "kickingPoints": 0,
+    "rushTds": 0.024882341483127048,
+    "recTds": 0.47276448817941386
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.23982784218724973
+   },
+   "anytimeTd": 0.3920403897075026,
+   "points": 15.35,
+   "floor": 6.53,
+   "ceiling": 25.69,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.3920403897075026,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 130
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 73.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -112
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 4.5,
+     "probability": 0.550561797752809,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -140
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 76.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 72.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 5.5,
+     "probability": 0.4165029469548133,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": 125
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 77.5,
+     "probability": 0.5030135004821601,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -117
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 63.5,
+     "probability": 0.6017069701280228,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -180
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 68.5,
+     "probability": 0.554140127388535,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -145
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 78.5,
+     "probability": 0.45920859794821695,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 105
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 83.5,
+     "probability": 0.40847201210287454,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 130
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Matthew Golden",
+   "playerId": "matthew golden",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 5.060184277937928,
+    "recYards": 70.42569104226723,
+    "kickingPoints": 0,
+    "rushTds": 0.024882341483127048,
+    "recTds": 0.47276448817941386
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.2527484321103035
+   },
+   "anytimeTd": 0.3920403897075026,
+   "points": 15.85,
+   "floor": 6.81,
+   "ceiling": 26.39,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.3920403897075026,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 130
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 75.5,
+     "probability": 0.5042122999157539,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -114
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 5.5,
+     "probability": 0.40953986991086483,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": 128
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 73.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 74.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 65.5,
+     "probability": 0.5915279878971256,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -170
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 70.5,
+     "probability": 0.5407914020517831,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -135
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 80.5,
+     "probability": 0.45920859794821695,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 105
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 85.5,
+     "probability": 0.40847201210287454,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 130
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Kyle Monangai",
+   "playerId": "kyle monangai",
+   "position": "RB",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 45.5,
+    "carries": 0,
+    "receptions": 1.2289560446730456,
+    "recYards": 6.324999999999999,
+    "kickingPoints": 0,
+    "rushTds": 0.35787657837903675,
+    "recTds": 0.08946914459475919
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0.008807169569901463,
+    "rec100": 0
+   },
+   "anytimeTd": 0.3606771585309024,
+   "points": 9.12,
+   "floor": 3.75,
+   "ceiling": 16.26,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.3606771585309024,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 150
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 7.5,
+     "probability": 0.48945992664108945,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -107
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.3675598766895897,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": 154
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 46.5,
+     "probability": 0.4969046636401156,
+     "devigged": true,
+     "book": "BetOnline.ag",
+     "americanOdds": -112
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 6.5,
+     "probability": 0.47614107883817425,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -102
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 45.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 5.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 0.5,
+     "probability": 0.6544610624033007,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -235
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 36.5,
+     "probability": 0.6529968454258674,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -230
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 41.5,
+     "probability": 0.5751633986928104,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -160
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 51.5,
+     "probability": 0.43668122270742354,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 115
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 56.5,
+     "probability": 0.36664695446481377,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 155
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Rome Odunze",
+   "playerId": "rome odunze",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 3.7274995664599215,
+    "recYards": 53.5281233742247,
+    "kickingPoints": 0,
+    "rushTds": 0.02079558447981269,
+    "recTds": 0.395116105116441
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.08299277211843914
+   },
+   "anytimeTd": 0.3402614703121721,
+   "points": 11.82,
+   "floor": 5.1,
+   "ceiling": 21.24,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.3402614703121721,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 165
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 59.5,
+     "probability": 0.5042122999157539,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -114
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 3.5,
+     "probability": 0.5638007147361783,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -149
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 56.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 4.5,
+     "probability": 0.4248366013071895,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": 120
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 58.5,
+     "probability": 0.4969864995178399,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -114
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 49.5,
+     "probability": 0.6090534979423868,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -185
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 54.5,
+     "probability": 0.554140127388535,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -145
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 64.5,
+     "probability": 0.4458598726114649,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 110
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 69.5,
+     "probability": 0.3982930298719773,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 135
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Luther Burden III",
+   "playerId": "luther burden",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 1.507961175459289,
+    "carries": 0,
+    "receptions": 4.440001344289136,
+    "recYards": 52.70000504108426,
+    "kickingPoints": 0,
+    "rushTds": 0.018620518151781958,
+    "recTds": 0.3537898448838572
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.07602457279279529
+   },
+   "anytimeTd": 0.3109285849404331,
+   "points": 12.32,
+   "floor": 5.63,
+   "ceiling": 22.29,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.3109285849404331,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 190
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 54.5,
+     "probability": 0.5042122999157539,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -114
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 4.5,
+     "probability": 0.48581617766250607,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -108
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 1.5,
+     "probability": 0.5042122999157539,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -114
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 51.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 2.5,
+     "probability": 0.3865700692041523,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": 144
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 52.5,
+     "probability": 0.5050233081498151,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -118
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 44.5,
+     "probability": 0.6161482461945732,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -190
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 49.5,
+     "probability": 0.554140127388535,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -145
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 59.5,
+     "probability": 0.4458598726114649,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 110
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 64.5,
+     "probability": 0.3982930298719773,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 135
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Colston Loveland",
+   "playerId": "colston loveland",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 3.227805476237571,
+    "recYards": 31.35427053589089,
+    "kickingPoints": 0,
+    "rushTds": 0.016548899988190514,
+    "recTds": 0.3144290997756197
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.0002279172020880349
+   },
+   "anytimeTd": 0.28177903010226746,
+   "points": 8.35,
+   "floor": 3.69,
+   "ceiling": 15.85,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.28177903010226746,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 220
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 27.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 3.5,
+     "probability": 0.4121896998888477,
+     "devigged": true,
+     "book": "BetOnline.ag",
+     "americanOdds": 128
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 30.5,
+     "probability": 0.4796954314720812,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -105
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 25.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetOnline.ag",
+     "americanOdds": -114
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 28.5,
+     "probability": 0.4939310568053083,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -112
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Caleb Williams",
+   "playerId": "caleb williams",
+   "position": "QB",
+   "projection": {
+    "passYards": 239.5,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 21.5,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.188441478819332,
+    "recTds": 0
+   },
+   "bonuses": {
+    "pass300": 0.18546805496824503,
+    "rush100": 2.0117241206207837e-13,
+    "rec100": 0
+   },
+   "anytimeTd": 0.17175102787185825,
+   "points": 13.42,
+   "floor": 8.6,
+   "ceiling": 23.26,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.17175102787185825,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 425
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 239.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -112
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 21.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 235.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 236.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 19.5,
+     "probability": 0.4949766918501849,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 238.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 209.5,
+     "probability": 0.6705882352941177,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -250
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 219.5,
+     "probability": 0.6161482461945732,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -190
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 229.5,
+     "probability": 0.554140127388535,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -145
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 249.5,
+     "probability": 0.4458598726114649,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 110
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 259.5,
+     "probability": 0.39094650205761317,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 140
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 269.5,
+     "probability": 0.34700315457413244,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 170
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Kalif Raymond",
+   "playerId": "kalif raymond",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 2.54932650058462,
+    "recYards": 25.309974377192326,
+    "kickingPoints": 0,
+    "rushTds": 0.008952993871020483,
+    "recTds": 0.17010688354938913
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.000001135999904033902
+   },
+   "anytimeTd": 0.163944162968592,
+   "points": 6.15,
+   "floor": 2.94,
+   "ceiling": 13.75,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.163944162968592,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 450
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 22.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 2.5,
+     "probability": 0.5203045685279188,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -125
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 23.5,
+     "probability": 0.4969864995178399,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -114
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Savion Williams",
+   "playerId": "savion williams",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 5.407680070650135,
+    "carries": 0,
+    "receptions": 3.2774949979855377,
+    "recYards": 35.74060624244577,
+    "kickingPoints": 0,
+    "rushTds": 0.008952993871020483,
+    "recTds": 0.17010688354938913
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.002005307603253015
+   },
+   "anytimeTd": 0.163944162968592,
+   "points": 8.47,
+   "floor": 4.25,
+   "ceiling": 17.65,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.163944162968592,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 450
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 36.5,
+     "probability": 0.4936802190857383,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -109
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 3.5,
+     "probability": 0.42910447761194026,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": 120
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 5.5,
+     "probability": 0.48638115990613473,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -106
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 33.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 2.5,
+     "probability": 0.5904601300891351,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -172
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 35.5,
+     "probability": 0.4920127795527157,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -112
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 26.5,
+     "probability": 0.6333530455351862,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -210
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 31.5,
+     "probability": 0.5633187772925765,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -150
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 41.5,
+     "probability": 0.4248366013071895,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 120
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 46.5,
+     "probability": 0.36664695446481377,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 155
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Chicago Bears D/ST",
+   "playerId": "chicago bears dst",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.008952993871020483,
+    "recTds": 0.17010688354938913
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.163944162968592,
+   "points": 1.07,
+   "floor": 0,
+   "ceiling": 6,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.163944162968592,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 450
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Jonnu Smith",
+   "playerId": "jonnu smith",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 1.5666836209182908,
+    "recYards": 16.72506357844359,
+    "kickingPoints": 0,
+    "rushTds": 0.007169513475393215,
+    "recTds": 0.13622075603247108
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 6.661338147750939e-16
+   },
+   "anytimeTd": 0.1335841327892231,
+   "points": 4.1,
+   "floor": 1.87,
+   "ceiling": 4.93,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.1335841327892231,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 575
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 15.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -112
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.5445920303605313,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -140
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 16.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 14.5,
+     "probability": 0.5203045685279188,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -125
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Green Bay Packers D/ST",
+   "playerId": "green bay packers dst",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.00664066446761592,
+    "recTds": 0.12617262488470246
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.12437143397617323,
+   "points": 0.8,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.12437143397617323,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 625
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Sam Roush",
+   "playerId": "sam roush",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 1.0996101612370448,
+    "recYards": 8.625,
+    "kickingPoints": 0,
+    "rushTds": 0.005787161984093871,
+    "recTds": 0.10995607769778355
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.10929610864572799,
+   "points": 2.66,
+   "floor": 1.09,
+   "ceiling": 3.03,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.10929610864572799,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 725
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 7.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.33175355450236965,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": 182
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 0.5,
+     "probability": 0.726027397260274,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": -265
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Chris Brooks",
+   "playerId": "chris brooks",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 7.596373101038762,
+    "carries": 0,
+    "receptions": 1.479617881972575,
+    "recYards": 13.225,
+    "kickingPoints": 0,
+    "rushTds": 0.005278476852392496,
+    "recTds": 0.10029106019545742
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.10018809959191732,
+   "points": 4.2,
+   "floor": 2.08,
+   "ceiling": 5.39,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.10018809959191732,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 800
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 11.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.5348837209302326,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 6.5,
+     "probability": 0.47614107883817425,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -102
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 9.5,
+     "probability": 0.5346534653465347,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -135
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 7.5,
+     "probability": 0.5101214574898786,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -120
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 10.5,
+     "probability": 0.4969864995178399,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -114
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Jordan Love",
+   "playerId": "jordan love",
+   "position": "QB",
+   "projection": {
+    "passYards": 266.5,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 4.528511274947312,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.09972646313437036,
+    "recTds": 0
+   },
+   "bonuses": {
+    "pass300": 0.3291575530174473,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.09491504171865851,
+   "points": 12.7,
+   "floor": 8.55,
+   "ceiling": 16.47,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.09491504171865851,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 850
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 270.5,
+     "probability": 0.5021058838394474,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 5.5,
+     "probability": 0.5105400733589106,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -117
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 266.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 4.5,
+     "probability": 0.5050233081498151,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -118
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 264.5,
+     "probability": 0.5346534653465347,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -135
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 265.5,
+     "probability": 0.4969864995178399,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -114
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 240.5,
+     "probability": 0.6653734238603297,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -245
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 250.5,
+     "probability": 0.6090534979423868,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -185
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 260.5,
+     "probability": 0.554140127388535,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -145
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 280.5,
+     "probability": 0.4458598726114649,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 110
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 290.5,
+     "probability": 0.39094650205761317,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 140
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 300.5,
+     "probability": 0.34700315457413244,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 170
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Zavion Thomas",
+   "playerId": "zavion thomas",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0.686452024550112,
+    "recYards": 7.12419509206292,
+    "kickingPoints": 0,
+    "rushTds": 0.004276373824880855,
+    "recTds": 0.08125110267273623
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.081972081484296,
+   "points": 1.91,
+   "floor": 0.61,
+   "ceiling": 2.37,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.081972081484296,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 1000
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 6.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 0.5,
+     "probability": 0.6453900709219857,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": -182
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 7.5,
+     "probability": 0.4928711096627016,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -111
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Mark Redman",
+   "playerId": "mark redman",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0.4401134520946375,
+    "recYards": 0.5628504845905306,
+    "kickingPoints": 0,
+    "rushTds": 0.003099773724780183,
+    "recTds": 0.05889570077082347
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.06011285975515039,
+   "points": 0.87,
+   "floor": 0.03,
+   "ceiling": 1.07,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.06011285975515039,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 1400
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 0.5,
+     "probability": 0.49157113958192844,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -108
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 0.5,
+     "probability": 0.5141838223374939,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -122
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 3.5,
+     "probability": 0.46691027202598456,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": 102
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Qadir Ismail",
+   "playerId": "qadir ismail",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0025696149536786183,
+    "recTds": 0.048822684119893746
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.05009404979595866,
+   "points": 0.31,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.05009404979595866,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 1700
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Hayden Large",
+   "playerId": "hayden large",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0025696149536786183,
+    "recTds": 0.048822684119893746
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.05009404979595866,
+   "points": 0.31,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.05009404979595866,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 1700
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Kaleb Johnson",
+   "playerId": "kaleb johnson",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0019996605991632744,
+    "recTds": 0.03799355138410221
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.039204038970750255,
+   "points": 0.24,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.039204038970750255,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": 2200
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Tanner Arkin",
+   "playerId": "tanner arkin",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0025696149536786183,
+    "recTds": 0.048822684119893746
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.05009404979595866,
+   "points": 0.31,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.05009404979595866,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 1700
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Bo Melton",
+   "playerId": "bo melton",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0.4487277111344171,
+    "recYards": 3.881008706431697,
+    "kickingPoints": 0,
+    "rushTds": 0.0023066287872567167,
+    "recTds": 0.043825946957877615
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.0450846448163628,
+   "points": 1.11,
+   "floor": 0.21,
+   "ceiling": 1.6,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.0450846448163628,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 1900
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 0.5,
+     "probability": 0.48581617766250607,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -108
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 3.5,
+     "probability": 0.47614107883817425,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -102
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "MarShawn Lloyd",
+   "playerId": "marshawn lloyd",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0023066287872567167,
+    "recTds": 0.043825946957877615
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.0450846448163628,
+   "points": 0.28,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.0450846448163628,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 1900
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Skyy Moore",
+   "playerId": "skyy moore",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0021943424951640566,
+    "recTds": 0.04169250740811707
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.04293775696796456,
+   "points": 0.26,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.04293775696796456,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 2000
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Jahdae Walker",
+   "playerId": "jahdae walker",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0012683019906009954,
+    "recTds": 0.02409773782141891
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.02504702489797933,
+   "points": 0.15,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.02504702489797933,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": 3500
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Roschon Johnson",
+   "playerId": "roschon johnson",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.001525869215423397,
+    "recTds": 0.028991515093044543
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.030056429877575196,
+   "points": 0.18,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.030056429877575196,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": 2900
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Salvon Ahmed",
+   "playerId": "salvon ahmed",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0014759138357439182,
+    "recTds": 0.02804236287913444
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.029086867623459866,
+   "points": 0.18,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.029086867623459866,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 3000
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "J. Michael Sturdivant",
+   "playerId": "j michael sturdivant",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0011118975074478818,
+    "recTds": 0.021126052641509754
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.021992509666518438,
+   "points": 0.13,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.021992509666518438,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 4000
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Chicago Bears Defense",
+   "playerId": "chicago bears defense",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.005607034526654394,
+    "recTds": 0.10653365600643347
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.10608151721497128,
+   "points": 0.67,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.10608151721497128,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 750
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Green Bay Packers Defense",
+   "playerId": "green bay packers defense",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.005278476852392496,
+    "recTds": 0.10029106019545742
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.10018809959191732,
+   "points": 0.63,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.10018809959191732,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 800
+    }
+   ],
+   "gameId": "2828c07018dfafbe96aba205809cc7ac",
+   "team": null,
+   "opponent": null
   },
   {
    "playerName": "Chicago Bears",
    "playerId": "chicago bears",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 23.25,
+    "pointsAllowed": 22.25,
     "sacks": 2.7024999999999997,
     "takeaways": 1.645,
     "defensiveTds": 0.141
    },
-   "points": 7.2,
-   "floor": 2.7,
-   "ceiling": 16.2,
+   "points": 7.43,
+   "floor": 2.93,
+   "ceiling": 16.43,
    "lines": [],
    "gameId": "2828c07018dfafbe96aba205809cc7ac",
    "team": "Chicago Bears",
@@ -60,32 +2592,2483 @@
    "playerId": "green bay packers",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 26.75,
+    "pointsAllowed": 25.75,
     "sacks": 1.8974999999999997,
     "takeaways": 1.1549999999999998,
     "defensiveTds": 0.09899999999999999
    },
-   "points": 4.44,
-   "floor": -0.06,
-   "ceiling": 13.44,
+   "points": 4.64,
+   "floor": 0.14,
+   "ceiling": 13.64,
    "lines": [],
    "gameId": "2828c07018dfafbe96aba205809cc7ac",
    "team": "Green Bay Packers",
    "opponent": "Chicago Bears"
   },
   {
+   "playerName": "James Cook",
+   "playerId": "james cook",
+   "position": "RB",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 93.5,
+    "carries": 0,
+    "receptions": 1.4431477246486957,
+    "recYards": 8.984225701285046,
+    "kickingPoints": 0,
+    "rushTds": 0.6570017054725072,
+    "recTds": 0.1642504263681268
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0.4489390310019201,
+    "rec100": 0
+   },
+   "anytimeTd": 0.5601194788743966,
+   "points": 17.97,
+   "floor": 6.97,
+   "ceiling": 31.86,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.5601194788743966,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": -160
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 8.5,
+     "probability": 0.47614107883817425,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -102
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.4587155963302753,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": 118
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 92.5,
+     "probability": 0.5042122999157539,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -114
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 93.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 94.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetOnline.ag",
+     "americanOdds": -114
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 87.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 72.5,
+     "probability": 0.7107583774250441,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -310
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 82.5,
+     "probability": 0.6017069701280228,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -180
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 102.5,
+     "probability": 0.3982930298719773,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 135
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 112.5,
+     "probability": 0.3125,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 200
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Josh Allen",
+   "playerId": "josh allen",
+   "position": "QB",
+   "projection": {
+    "passYards": 235.5,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 42.5,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.7295395983836699,
+    "recTds": 0
+   },
+   "bonuses": {
+    "pass300": 0.16587890378433556,
+    "rush100": 0.0036553612785172884,
+    "rec100": 0
+   },
+   "anytimeTd": 0.5178690871489572,
+   "points": 18.56,
+   "floor": 9.69,
+   "ceiling": 32.58,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.5178690871489572,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": -132
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 242.5,
+     "probability": 0.4978941161605526,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -111
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 43.5,
+     "probability": 0.5042122999157539,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -114
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 235.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 42.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 233.5,
+     "probability": 0.5101214574898786,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -120
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 212.5,
+     "probability": 0.6705882352941177,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -250
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 222.5,
+     "probability": 0.6161482461945732,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -190
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 232.5,
+     "probability": 0.554140127388535,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -145
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 252.5,
+     "probability": 0.4458598726114649,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 110
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 262.5,
+     "probability": 0.39094650205761317,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 140
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 272.5,
+     "probability": 0.3400000000000001,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 175
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 33.5,
+     "probability": 0.66,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -240
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 38.5,
+     "probability": 0.5751633986928104,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -160
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 48.5,
+     "probability": 0.4248366013071895,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 120
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 53.5,
+     "probability": 0.36664695446481377,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 155
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Jonah Coleman",
+   "playerId": "jonah coleman",
+   "position": "RB",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 47.5,
+    "carries": 0,
+    "receptions": 1.5413751652336036,
+    "recYards": 10.842228107529053,
+    "kickingPoints": 0,
+    "rushTds": 0.5488888546737601,
+    "recTds": 0.13722221366844004
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0.014281164735833518,
+    "rec100": 0
+   },
+   "anytimeTd": 0.4964695380932151,
+   "points": 11.54,
+   "floor": 4.32,
+   "ceiling": 17.81,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.4964695380932151,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": -120
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 10.5,
+     "probability": 0.5021058838394474,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.5281576830249397,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -130
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 49.5,
+     "probability": 0.495787700084246,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -110
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 47.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 9.5,
+     "probability": 0.4839948783610755,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -108
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 51.5,
+     "probability": 0.4424778761061946,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": 110
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 39.5,
+     "probability": 0.6456256921373201,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -220
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 44.5,
+     "probability": 0.5751633986928104,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -160
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 54.5,
+     "probability": 0.43668122270742354,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 115
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 59.5,
+     "probability": 0.375,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 150
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "DJ Moore",
+   "playerId": "dj moore",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 4.166195104095733,
+    "recYards": 53.07323164035899,
+    "kickingPoints": 0,
+    "rushTds": 0.01965726599658935,
+    "recTds": 0.37348805393519763
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.07913470876317241
+   },
+   "anytimeTd": 0.3250693404181766,
+   "points": 12.07,
+   "floor": 5.37,
+   "ceiling": 21.75,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.3250693404181766,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 180
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 55.5,
+     "probability": 0.5021058838394474,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 4.5,
+     "probability": 0.4165029469548133,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": 125
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 53.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 45.5,
+     "probability": 0.6161482461945732,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -190
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 50.5,
+     "probability": 0.554140127388535,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -145
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 60.5,
+     "probability": 0.4458598726114649,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 110
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 65.5,
+     "probability": 0.3982930298719773,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 135
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Pat Bryant",
+   "playerId": "pat bryant",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 4.624125517511833,
+    "recYards": 58.924686390190885,
+    "kickingPoints": 0,
+    "rushTds": 0.01923655525838121,
+    "recTds": 0.36549454990924296
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.13336193356179693
+   },
+   "anytimeTd": 0.3193663695336471,
+   "points": 13.23,
+   "floor": 5.96,
+   "ceiling": 23.57,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.3193663695336471,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 185
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 60.5,
+     "probability": 0.495787700084246,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -110
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 4.5,
+     "probability": 0.5281576830249397,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -130
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 56.5,
+     "probability": 0.5346534653465347,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -135
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 59.5,
+     "probability": 0.4989820846905537,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -114
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 50.5,
+     "probability": 0.6090534979423868,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -185
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 55.5,
+     "probability": 0.554140127388535,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -145
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 65.5,
+     "probability": 0.4458598726114649,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 110
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 70.5,
+     "probability": 0.3982930298719773,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 135
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "RJ Harvey",
+   "playerId": "rj harvey",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 19.5,
+    "carries": 0,
+    "receptions": 4.075935441484429,
+    "recYards": 37.375,
+    "kickingPoints": 0,
+    "rushTds": 0.01673418894389384,
+    "recTds": 0.3179495899339829
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 1.1102230246251565e-16,
+    "rec100": 0.0036703962217763397
+   },
+   "anytimeTd": 0.2844356728659045,
+   "points": 11.78,
+   "floor": 5.69,
+   "ceiling": 21.26,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.2844356728659045,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 220
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 33.5,
+     "probability": 0.5063197809142617,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 4.5,
+     "probability": 0.4248366013071895,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": 120
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 21.5,
+     "probability": 0.5084288604180714,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -116
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 32.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 3.5,
+     "probability": 0.6183206106870228,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": -162
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 19.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 31.5,
+     "probability": 0.5030135004821601,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -117
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 20.5,
+     "probability": 0.48893805309734506,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -110
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 23.5,
+     "probability": 0.6653734238603297,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -245
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 28.5,
+     "probability": 0.5834970530451867,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -165
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 38.5,
+     "probability": 0.4458598726114649,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 110
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 43.5,
+     "probability": 0.38385175380542685,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 145
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Dalton Kincaid",
+   "playerId": "dalton kincaid",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 3.3805669145028148,
+    "recYards": 41.72712592938555,
+    "kickingPoints": 0,
+    "rushTds": 0.014573241517654146,
+    "recTds": 0.27689158883542875
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.01277017736586894
+   },
+   "anytimeTd": 0.25283170921413733,
+   "points": 9.34,
+   "floor": 4.29,
+   "ceiling": 18.27,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.25283170921413733,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 260
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 42.5,
+     "probability": 0.4978941161605526,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -111
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 3.5,
+     "probability": 0.4629629629629629,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": 116
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 41.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 38.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 40.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 32.5,
+     "probability": 0.6333530455351862,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -210
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 37.5,
+     "probability": 0.5633187772925765,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -150
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 47.5,
+     "probability": 0.43668122270742354,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 52.5,
+     "probability": 0.38385175380542685,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 145
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Khalil Shakir",
+   "playerId": "khalil shakir",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 4.584000735419403,
+    "recYards": 56.040002757822755,
+    "kickingPoints": 0,
+    "rushTds": 0.01557853486732831,
+    "recTds": 0.2959921624792379
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.1054974980727339
+   },
+   "anytimeTd": 0.2677041626973219,
+   "points": 12.37,
+   "floor": 5.8,
+   "ceiling": 22.94,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.2677041626973219,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 240
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 54.5,
+     "probability": 0.495787700084246,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -110
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 4.5,
+     "probability": 0.5192307692307692,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": -108
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 55.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 52.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 44.5,
+     "probability": 0.6161482461945732,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -190
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 49.5,
+     "probability": 0.554140127388535,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -145
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 59.5,
+     "probability": 0.4458598726114649,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 110
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 64.5,
+     "probability": 0.3982930298719773,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 135
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Jaylen Waddle",
+   "playerId": "jaylen waddle",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 3.4335644956796028,
+    "recYards": 39.7379529079133,
+    "kickingPoints": 0,
+    "rushTds": 0.014573241517654146,
+    "recTds": 0.27689158883542875
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.007640481111057529
+   },
+   "anytimeTd": 0.25283170921413733,
+   "points": 9.18,
+   "floor": 4.24,
+   "ceiling": 17.91,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.25283170921413733,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 260
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 38.5,
+     "probability": 0.4978941161605526,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -111
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 3.5,
+     "probability": 0.4796954314720812,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -105
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 41.5,
+     "probability": 0.4969864995178399,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -114
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 28.5,
+     "probability": 0.6395881006864989,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -215
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 33.5,
+     "probability": 0.5633187772925765,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -150
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 43.5,
+     "probability": 0.43668122270742354,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 48.5,
+     "probability": 0.38385175380542685,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 145
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Courtland Sutton",
+   "playerId": "courtland sutton",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 2.277788359678047,
+    "recYards": 22.191706348792675,
+    "kickingPoints": 0,
+    "rushTds": 0.01179918812421842,
+    "recTds": 0.22418457436014996
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 9.640382936382252e-9
+   },
+   "anytimeTd": 0.21020650188704257,
+   "points": 5.91,
+   "floor": 2.61,
+   "ceiling": 12.83,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.21020650188704257,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 333
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 20.5,
+     "probability": 0.5042122999157539,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -114
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 2.5,
+     "probability": 0.39869517941283067,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": 137
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 19.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.6456256921373201,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -220
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Keon Coleman",
+   "playerId": "keon coleman",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 1.5089611715507751,
+    "recYards": 18.608604393315407,
+    "kickingPoints": 0,
+    "rushTds": 0.00951992326227774,
+    "recTds": 0.18087854198327707
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 1.18849374786123e-12
+   },
+   "anytimeTd": 0.17337031488969415,
+   "points": 4.51,
+   "floor": 1.92,
+   "ceiling": 11.16,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.17337031488969415,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 425
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 16.5,
+     "probability": 0.5073240143969199,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -116
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.5062344139650873,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -116
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 18.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 17.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Bo Nix",
+   "playerId": "bo nix",
+   "position": "QB",
+   "projection": {
+    "passYards": 233.5,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 8.5,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.17070531897875,
+    "recTds": 0
+   },
+   "bonuses": {
+    "pass300": 0.15637153346475907,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.1569300264087749,
+   "points": 11.68,
+   "floor": 7.65,
+   "ceiling": 20.87,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.1569300264087749,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": 480
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 234.5,
+     "probability": 0.4978941161605526,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -111
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 8.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 233.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 241.5,
+     "probability": 0.5030135004821601,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -117
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 204.5,
+     "probability": 0.6705882352941177,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -250
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 214.5,
+     "probability": 0.6161482461945732,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -190
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 224.5,
+     "probability": 0.554140127388535,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -145
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 244.5,
+     "probability": 0.4458598726114649,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 110
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 254.5,
+     "probability": 0.39094650205761317,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 140
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 264.5,
+     "probability": 0.34700315457413244,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 170
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Evan Engram",
+   "playerId": "evan engram",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 1.5723326482614168,
+    "recYards": 16.71085350159907,
+    "kickingPoints": 0,
+    "rushTds": 0.009045518411318926,
+    "recTds": 0.1718648498150596
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 6.661338147750939e-16
+   },
+   "anytimeTd": 0.1654898460310717,
+   "points": 4.33,
+   "floor": 1.87,
+   "ceiling": 10.94,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.1654898460310717,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 450
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 15.5,
+     "probability": 0.4978941161605526,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -111
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.5481788842784694,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -145
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 14.5,
+     "probability": 0.4949766918501849,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -113
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Dawson Knox",
+   "playerId": "dawson knox",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 1.3755463689223064,
+    "recYards": 13.246177280810507,
+    "kickingPoints": 0,
+    "rushTds": 0.007542881128434537,
+    "recTds": 0.1433147414402562
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.14002986971859915,
+   "points": 3.61,
+   "floor": 1.57,
+   "ceiling": 4.09,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.14002986971859915,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 550
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 9.5,
+     "probability": 0.495787700084246,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -110
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.40590405904059046,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": 130
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 11.5,
+     "probability": 0.5030135004821601,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -117
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Adam Trautman",
+   "playerId": "adam trautman",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 1.1051434229111023,
+    "recYards": 8.625,
+    "kickingPoints": 0,
+    "rushTds": 0.005663007627191345,
+    "recTds": 0.10759714491663554
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.10708166507892874,
+   "points": 2.65,
+   "floor": 1.1,
+   "ceiling": 3.04,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.10708166507892874,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 750
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 8.5,
+     "probability": 0.4869204764971024,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -109
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.34081796311146756,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": 174
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 7.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Ty Johnson",
+   "playerId": "ty johnson",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 2.4273716329790527,
+    "carries": 0,
+    "receptions": 1.707557295602539,
+    "recYards": 17.25333985850952,
+    "kickingPoints": 0,
+    "rushTds": 0.005663007627191345,
+    "recTds": 0.10759714491663554
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 7.549516567451064e-15
+   },
+   "anytimeTd": 0.10708166507892874,
+   "points": 4.36,
+   "floor": 2.13,
+   "ceiling": 5.58,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.10708166507892874,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 750
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 14.5,
+     "probability": 0.5021058838394474,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.6254681647940076,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": -167
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 2.5,
+     "probability": 0.47614107883817425,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -102
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 13.5,
+     "probability": 0.5481788842784694,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -145
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 15.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetOnline.ag",
+     "americanOdds": -114
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Buffalo Bills D/ST",
+   "playerId": "buffalo bills dst",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0060391792798456774,
+    "recTds": 0.11474440631706787
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.1137742691463618,
+   "points": 0.72,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.1137742691463618,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 700
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Denver Broncos D/ST",
+   "playerId": "denver broncos dst",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.005663007627191345,
+    "recTds": 0.10759714491663554
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.10708166507892874,
+   "points": 0.68,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.10708166507892874,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 750
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Marvin Mims Jr.",
+   "playerId": "marvin mims",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.004771577200873073,
+    "recTds": 0.09065996681658837
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.09101941531708944,
+   "points": 0.57,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.09101941531708944,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 900
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Nate Adkins",
+   "playerId": "nate adkins",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.004318484037791701,
+    "recTds": 0.08205119671804231
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.08274492301553585,
+   "points": 0.52,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.08274492301553585,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 1000
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Troy Franklin",
+   "playerId": "troy franklin",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0.6413023396063341,
+    "recYards": 7.637757677321269,
+    "kickingPoints": 0,
+    "rushTds": 0.004533730692532051,
+    "recTds": 0.08614088315810897
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.08668515744484707,
+   "points": 1.95,
+   "floor": 0.59,
+   "ceiling": 2.41,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.08668515744484707,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 950
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 7.5,
+     "probability": 0.4978941161605526,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -111
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 0.5,
+     "probability": 0.611260053619303,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -190
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 6.5,
+     "probability": 0.4869204764971024,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -109
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Tyler Badie",
+   "playerId": "tyler badie",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0033611790989229434,
+    "recTds": 0.06386240287953591
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.06501386808363531,
+   "points": 0.4,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.06501386808363531,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 1300
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Jackson Hawes",
+   "playerId": "jackson hawes",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0029284657944721165,
+    "recTds": 0.05564085009497021
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.0568871345731809,
+   "points": 0.35,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.0568871345731809,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 1500
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Tyrell Shavers",
+   "playerId": "tyrell shavers",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0030258484378006263,
+    "recTds": 0.057491120318211894
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.05872220343038028,
+   "points": 0.36,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.05872220343038028,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 1450
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Skyler Bell",
+   "playerId": "skyler bell",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0033611790989229434,
+    "recTds": 0.06386240287953591
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.06501386808363531,
+   "points": 0.4,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.06501386808363531,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 1300
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Ray Davis",
+   "playerId": "ray davis",
+   "position": "RB",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 1.5301614602456222,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.03230239017928803,
+    "recTds": 0.008075597544822007
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.03957365883351714,
+   "points": 0.4,
+   "floor": 0.09,
+   "ceiling": 0.23,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.03957365883351714,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 2200
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 1.5,
+     "probability": 0.5157232704402516,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -120
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 3.5,
+     "probability": 0.46691027202598456,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": 102
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Adam Prentice",
+   "playerId": "adam prentice",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.002215496155652952,
+    "recTds": 0.04209442695740608
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.04334257872242354,
+   "points": 0.27,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.04334257872242354,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 2000
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Greg Dortch",
+   "playerId": "greg dortch",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0013567635063600246,
+    "recTds": 0.025778506620840462
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.026770416269732186,
+   "points": 0.16,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.026770416269732186,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 3300
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Buffalo Bills Defense",
+   "playerId": "buffalo bills defense",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0060391792798456774,
+    "recTds": 0.11474440631706787
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.1137742691463618,
+   "points": 0.72,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.1137742691463618,
+     "devigged": false,
+     "book": "Bovada",
+     "americanOdds": 700
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Denver Broncos Defense",
+   "playerId": "denver broncos defense",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0058450404727844974,
+    "recTds": 0.11105576898290544
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.11032656402071447,
+   "points": 0.7,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.11032656402071447,
+     "devigged": false,
+     "book": "Bovada",
+     "americanOdds": 725
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Keleki Latu",
+   "playerId": "keleki latu",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0033611790989229434,
+    "recTds": 0.06386240287953591
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.06501386808363531,
+   "points": 0.4,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.06501386808363531,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 1300
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Dallen Bentley",
+   "playerId": "dallen bentley",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0013174835333687443,
+    "recTds": 0.025032187134006137
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.026005547233454124,
+   "points": 0.16,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.026005547233454124,
+     "devigged": false,
+     "book": "BetOnline.ag",
+     "americanOdds": 3400
+    }
+   ],
+   "gameId": "126f27c71e8130ef87de0d137e833d9b",
+   "team": null,
+   "opponent": null
+  },
+  {
    "playerName": "Denver Broncos",
    "playerId": "denver broncos",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 27.5,
+    "pointsAllowed": 27.75,
     "sacks": 1.9549999999999998,
     "takeaways": 1.19,
     "defensiveTds": 0.102
    },
-   "points": 4.44,
-   "floor": -0.06,
-   "ceiling": 13.44,
+   "points": 4.39,
+   "floor": -0.11,
+   "ceiling": 13.39,
    "lines": [],
    "gameId": "126f27c71e8130ef87de0d137e833d9b",
    "team": "Denver Broncos",
@@ -96,32 +5079,2168 @@
    "playerId": "buffalo bills",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 24.5,
+    "pointsAllowed": 24.75,
     "sacks": 2.6449999999999996,
     "takeaways": 1.6099999999999999,
     "defensiveTds": 0.13799999999999998
    },
-   "points": 6.79,
-   "floor": 2.29,
-   "ceiling": 15.79,
+   "points": 6.73,
+   "floor": 2.23,
+   "ceiling": 15.73,
    "lines": [],
    "gameId": "126f27c71e8130ef87de0d137e833d9b",
    "team": "Buffalo Bills",
    "opponent": "Denver Broncos"
   },
   {
+   "playerName": "Jaxon Smith-Njigba",
+   "playerId": "jaxon smithnjigba",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 6.6048629075830405,
+    "recYards": 92.31823590343639,
+    "kickingPoints": 0,
+    "rushTds": 0.033365662492456455,
+    "recTds": 0.6339475873566726
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.45007432043479256
+   },
+   "anytimeTd": 0.4869147405431907,
+   "points": 21.19,
+   "floor": 8.97,
+   "ceiling": 32.5,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.4869147405431907,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": -105
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 94.5,
+     "probability": 0.4978941161605526,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -111
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 6.5,
+     "probability": 0.5166631951676735,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -121
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 96.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 97.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 74.5,
+     "probability": 0.6768402154398564,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -260
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 84.5,
+     "probability": 0.5834970530451867,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -165
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 104.5,
+     "probability": 0.4248366013071895,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 120
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 114.5,
+     "probability": 0.34700315457413244,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 170
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Emanuel Wilson",
+   "playerId": "emanuel wilson",
+   "position": "RB",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 62.5,
+    "carries": 0,
+    "receptions": 2.2676808496565086,
+    "recYards": 13.852281911727145,
+    "kickingPoints": 0,
+    "rushTds": 0.4821877964808019,
+    "recTds": 0.12054694912020048
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0.11820659407999023,
+    "rec100": 0
+   },
+   "anytimeTd": 0.4526871737476376,
+   "points": 13.87,
+   "floor": 5.83,
+   "ceiling": 22.31,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.4526871737476376,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 110
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 13.5,
+     "probability": 0.4978941161605526,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -111
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 2.5,
+     "probability": 0.3937341236240474,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": 140
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 62.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -112
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 12.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 63.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.625,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -200
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 65.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 66.5,
+     "probability": 0.4949766918501849,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -113
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Blake Corum",
+   "playerId": "blake corum",
+   "position": "RB",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 73.5,
+    "carries": 0,
+    "receptions": 1.5482946171015914,
+    "recYards": 10.785859080474419,
+    "kickingPoints": 0,
+    "rushTds": 0.42662479065676245,
+    "recTds": 0.10665619766419061
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0.23963311960657874,
+    "rec100": 0
+   },
+   "anytimeTd": 0.4133230716826257,
+   "points": 13.9,
+   "floor": 5.84,
+   "ceiling": 22.85,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.4133230716826257,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 130
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 10.5,
+     "probability": 0.495787700084246,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -110
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.5327102803738317,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": -114
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 72.5,
+     "probability": 0.5063197809142617,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 73.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 74.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 9.5,
+     "probability": 0.4949766918501849,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 52.5,
+     "probability": 0.7465080186239007,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -390
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 62.5,
+     "probability": 0.625,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -200
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 82.5,
+     "probability": 0.3982930298719773,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 135
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 92.5,
+     "probability": 0.30794165316045385,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 205
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "AJ Barner",
+   "playerId": "aj barner",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 2.3901415964405737,
+    "recYards": 22.424999999999997,
+    "kickingPoints": 0,
+    "rushTds": 0.0190543117454678,
+    "recTds": 0.36203192316388816
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 1.4856314400901738e-8
+   },
+   "anytimeTd": 0.3168810216233463,
+   "points": 6.92,
+   "floor": 2.7,
+   "ceiling": 13.02,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.3168810216233463,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 200
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 19.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -112
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 2.5,
+     "probability": 0.46691027202598456,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": 102
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 20.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 21.5,
+     "probability": 0.4939310568053083,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -112
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Kyren Williams",
+   "playerId": "kyren williams",
+   "position": "RB",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 20.285685862068878,
+    "carries": 0,
+    "receptions": 2.4786385450395034,
+    "recYards": 15.726936726338886,
+    "kickingPoints": 0,
+    "rushTds": 0.23032618776647815,
+    "recTds": 0.05758154694161954
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 2.886579864025407e-15,
+    "rec100": 0
+   },
+   "anytimeTd": 0.2501692275973787,
+   "points": 7.81,
+   "floor": 3.61,
+   "ceiling": 15.12,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.2501692275973787,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 280
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 15.5,
+     "probability": 0.48945992664108945,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -107
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 2.5,
+     "probability": 0.49095295536791317,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -111
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 20.5,
+     "probability": 0.49157113958192844,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -108
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 14.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Konata Mumpfield",
+   "playerId": "konata mumpfield",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 3.4335644956796028,
+    "recYards": 43.325866858798506,
+    "kickingPoints": 0,
+    "rushTds": 0.01103549067007814,
+    "recTds": 0.20967432273148467
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.018254605292912562
+   },
+   "anytimeTd": 0.19805063851459148,
+   "points": 9.15,
+   "floor": 4.41,
+   "ceiling": 18.68,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.19805063851459148,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 380
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 41.5,
+     "probability": 0.5021058838394474,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 3.5,
+     "probability": 0.4796954314720812,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -105
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 43.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 42.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 31.5,
+     "probability": 0.6333530455351862,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -210
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 36.5,
+     "probability": 0.5633187772925765,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -150
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 46.5,
+     "probability": 0.43668122270742354,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 51.5,
+     "probability": 0.38385175380542685,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 145
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Colby Parkinson",
+   "playerId": "colby parkinson",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 4.035973695976798,
+    "recYards": 37.375,
+    "kickingPoints": 0,
+    "rushTds": 0.01103549067007814,
+    "recTds": 0.20967432273148467
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.0036703962217763397
+   },
+   "anytimeTd": 0.19805063851459148,
+   "points": 9.11,
+   "floor": 4.53,
+   "ceiling": 18.24,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.19805063851459148,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 380
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 31.5,
+     "probability": 0.4928711096627016,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -111
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 3.5,
+     "probability": 0.607843137254902,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": -155
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 32.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 4.5,
+     "probability": 0.40640759418570166,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": 130
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 21.5,
+     "probability": 0.6705882352941177,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -250
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 26.5,
+     "probability": 0.5834970530451867,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -165
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 36.5,
+     "probability": 0.43668122270742354,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 41.5,
+     "probability": 0.375,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 150
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Cooper Kupp",
+   "playerId": "cooper kupp",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 2.297875647853271,
+    "recYards": 22.967033679449763,
+    "kickingPoints": 0,
+    "rushTds": 0.011165639661609697,
+    "recTds": 0.21214715357058422
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 3.8446432482075465e-8
+   },
+   "anytimeTd": 0.20013538207790293,
+   "points": 5.93,
+   "floor": 2.66,
+   "ceiling": 12.99,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.20013538207790293,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 375
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 19.5,
+     "probability": 0.5063197809142617,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 2.5,
+     "probability": 0.40847201210287454,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 130
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 20.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 22.5,
+     "probability": 0.5090470446320868,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -120
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 21.5,
+     "probability": 0.5060689431946916,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -118
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Tyler Higbee",
+   "playerId": "tyler higbee",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 2.669939438627708,
+    "recYards": 28.74627909558813,
+    "kickingPoints": 0,
+    "rushTds": 0.009883940869508504,
+    "recTds": 0.18779487652066157
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0.000035972409617279766
+   },
+   "anytimeTd": 0.17936661601321494,
+   "points": 6.73,
+   "floor": 3.19,
+   "ceiling": 14.55,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.17936661601321494,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": 430
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 26.5,
+     "probability": 0.5063197809142617,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 2.5,
+     "probability": 0.5665108372290694,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -155
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 27.5,
+     "probability": 0.4920127795527157,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -112
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Seattle Seahawks D/ST",
+   "playerId": "seattle seahawks dst",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0079060061700281,
+    "recTds": 0.15021411723053388
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.14625277921077523,
+   "points": 0.95,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.14625277921077523,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 550
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Rashid Shaheed",
+   "playerId": "rashid shaheed",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 1.5488744243938655,
+    "recYards": 17.358279091476994,
+    "kickingPoints": 0,
+    "rushTds": 0.008249799177301209,
+    "recTds": 0.15674618436872295
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 1.1546319456101628e-14
+   },
+   "anytimeTd": 0.15210289037920624,
+   "points": 4.27,
+   "floor": 1.88,
+   "ceiling": 5.01,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.15210289037920624,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 525
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 16.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.5330897279740154,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -130
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 17.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 18.5,
+     "probability": 0.5079872204472844,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -120
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Los Angeles Rams D/ST",
+   "playerId": "los angeles rams dst",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.007589773336620665,
+    "recTds": 0.14420569339579262
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.14083600961037615,
+   "points": 0.91,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.14083600961037615,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 575
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Velus Jones Jr.",
+   "playerId": "velus jones",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.004745072078682903,
+    "recTds": 0.09015636949497516
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.09053743474952752,
+   "points": 0.57,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.09053743474952752,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 950
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Max Klare",
+   "playerId": "max klare",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 1.2389954760795072,
+    "recYards": 10.924999999999999,
+    "kickingPoints": 0,
+    "rushTds": 0.004994569734929425,
+    "recTds": 0.09489682496365907
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.09506430648700391,
+   "points": 2.93,
+   "floor": 1.34,
+   "ceiling": 3.55,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.09506430648700391,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 900
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 9.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -112
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.35364526659412404,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": 164
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 8.5,
+     "probability": 0.5079872204472844,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -120
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Tutu Atwell",
+   "playerId": "tutu atwell",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0.6410911462640125,
+    "recYards": 9.754091798490046,
+    "kickingPoints": 0,
+    "rushTds": 0.0036510130704052327,
+    "recTds": 0.06936924833769942
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.07041800480518808,
+   "points": 2.05,
+   "floor": 0.69,
+   "ceiling": 2.76,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.07041800480518808,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 1250
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 9.5,
+     "probability": 0.495787700084246,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -110
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 0.5,
+     "probability": 0.6110981324465087,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -183
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 10.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 1.5,
+     "probability": 0.31792404193160334,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": 194
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 8.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Tory Horton",
+   "playerId": "tory horton",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0.4740517105372827,
+    "recYards": 2.875,
+    "kickingPoints": 0,
+    "rushTds": 0.0035159237031121534,
+    "recTds": 0.06680255035913091
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.06790307606214564,
+   "points": 1.18,
+   "floor": 0.19,
+   "ceiling": 1.46,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.06790307606214564,
+     "devigged": false,
+     "book": "BetRivers",
+     "americanOdds": 1300
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 4.5,
+     "probability": 0.47614107883817425,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -102
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 0.5,
+     "probability": 0.545942217794467,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -137
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 2.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 6.5,
+     "probability": 0.48893805309734506,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -110
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "CJ Daniels",
+   "playerId": "cj daniels",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0.6409992967680691,
+    "recYards": 6.9094917435481875,
+    "kickingPoints": 0,
+    "rushTds": 0.0035159237031121534,
+    "recTds": 0.06680255035913091
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.06790307606214564,
+   "points": 1.75,
+   "floor": 0.55,
+   "ceiling": 2.29,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.06790307606214564,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 1300
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 6.5,
+     "probability": 0.4936802190857383,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -109
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 0.5,
+     "probability": 0.6110277057458715,
+     "devigged": true,
+     "book": "BetOnline.ag",
+     "americanOdds": -185
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 5.5,
+     "probability": 0.5145711906744379,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -120
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Xavier Smith",
+   "playerId": "xavier smith",
+   "position": "WR",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0.4550218080901344,
+    "recYards": 2.8656214216637754,
+    "kickingPoints": 0,
+    "rushTds": 0.0035159237031121534,
+    "recTds": 0.06680255035913091
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.06790307606214564,
+   "points": 1.16,
+   "floor": 0.17,
+   "ceiling": 1.44,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.06790307606214564,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 1300
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 2.5,
+     "probability": 0.4978941161605526,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -111
+    },
+    {
+     "market": "player_receptions",
+     "label": "receptions",
+     "line": 0.5,
+     "probability": 0.5281576830249397,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -130
+    },
+    {
+     "market": "player_reception_yds",
+     "label": "receiving yards",
+     "line": 3.5,
+     "probability": 0.48542880932556204,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -106
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Eric Saubert",
+   "playerId": "eric saubert",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0025664460942404176,
+    "recTds": 0.04876247579056792
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.050033845519475734,
+   "points": 0.31,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.050033845519475734,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 1800
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Sam Darnold",
+   "playerId": "sam darnold",
+   "position": "QB",
+   "projection": {
+    "passYards": 218.5,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 4.557823860623257,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.051328921884808344,
+    "recTds": 0
+   },
+   "bonuses": {
+    "pass300": 0.09275788553537123,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.050033845519475734,
+   "points": 9.78,
+   "floor": 6.95,
+   "ceiling": 13.2,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.050033845519475734,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 1800
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 218.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -112
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 5.5,
+     "probability": 0.48542880932556204,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -106
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 223.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 216.5,
+     "probability": 0.4969864995178399,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -114
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 4.5,
+     "probability": 0.5101214574898786,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -120
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 188.5,
+     "probability": 0.6705882352941177,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -250
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 198.5,
+     "probability": 0.6161482461945732,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -190
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 208.5,
+     "probability": 0.554140127388535,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -145
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 228.5,
+     "probability": 0.4458598726114649,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 110
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 238.5,
+     "probability": 0.39094650205761317,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 140
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 248.5,
+     "probability": 0.3400000000000001,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 175
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Matthew Stafford",
+   "playerId": "matthew stafford",
+   "position": "QB",
+   "projection": {
+    "passYards": 200.5,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0.4301861750415852,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0372483820724174,
+    "recTds": 0
+   },
+   "bonuses": {
+    "pass300": 0.03891239126095247,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.03656319480269381,
+   "points": 8.4,
+   "floor": 6.13,
+   "ceiling": 11.3,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.03656319480269381,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 2500
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 197.5,
+     "probability": 0.5021058838394474,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_rush_yds",
+     "label": "rushing yards",
+     "line": 0.5,
+     "probability": 0.4444770965727509,
+     "devigged": true,
+     "book": "DraftKings",
+     "americanOdds": 113
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 200.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "FanDuel",
+     "americanOdds": -113
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 195.5,
+     "probability": 0.5,
+     "devigged": true,
+     "book": "BetMGM",
+     "americanOdds": -115
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 198.5,
+     "probability": 0.5030135004821601,
+     "devigged": true,
+     "book": "BetRivers",
+     "americanOdds": -117
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 167.5,
+     "probability": 0.6705882352941177,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -250
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 177.5,
+     "probability": 0.6161482461945732,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -190
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 187.5,
+     "probability": 0.554140127388535,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": -145
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 207.5,
+     "probability": 0.4458598726114649,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 110
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 217.5,
+     "probability": 0.39094650205761317,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 140
+    },
+    {
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "line": 227.5,
+     "probability": 0.3400000000000001,
+     "devigged": true,
+     "book": "Bovada",
+     "americanOdds": 175
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Jack Stoll",
+   "playerId": "jack stoll",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0015572971781097527,
+    "recTds": 0.029588646384085295
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.030665905318388354,
+   "points": 0.19,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.030665905318388354,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 3000
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Ronnie Rivers",
+   "playerId": "ronnie rivers",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.001172972493495477,
+    "recTds": 0.02228647737641406
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.023186416216342418,
+   "points": 0.14,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.023186416216342418,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 4000
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Nick Kallerup",
+   "playerId": "nick kallerup",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0013380836107859439,
+    "recTds": 0.02542358860493293
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.026406751801945526,
+   "points": 0.16,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.026406751801945526,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 3500
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Brady Russell",
+   "playerId": "brady russell",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0009407987747295047,
+    "recTds": 0.017875176719860587
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.018640060095490962,
+   "points": 0.11,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.018640060095490962,
+     "devigged": false,
+     "book": "BetMGM",
+     "americanOdds": 5000
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Brennan Presley",
+   "playerId": "brennan presley",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0013380836107859439,
+    "recTds": 0.02542358860493293
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.026406751801945526,
+   "points": 0.16,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.026406751801945526,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 3500
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Irv Charles",
+   "playerId": "irv charles",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.0007853512264236333,
+    "recTds": 0.014921673302049032
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.015584312538853099,
+   "points": 0.09,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.015584312538853099,
+     "devigged": false,
+     "book": "DraftKings",
+     "americanOdds": 6000
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Seattle Seahawks Defense",
+   "playerId": "seattle seahawks defense",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.006325257194558564,
+    "recTds": 0.1201798866966127
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.11883038310875488,
+   "points": 0.76,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.11883038310875488,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 700
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
+   "playerName": "Los Angeles Rams Defense",
+   "playerId": "los angeles rams defense",
+   "position": "FLEX",
+   "projection": {
+    "passYards": 0,
+    "passTds": 0,
+    "interceptions": 0,
+    "passAttempts": 0,
+    "completions": 0,
+    "rushYards": 0,
+    "carries": 0,
+    "receptions": 0,
+    "recYards": 0,
+    "kickingPoints": 0,
+    "rushTds": 0.004519331344737269,
+    "recTds": 0.0858672955500081
+   },
+   "bonuses": {
+    "pass300": 0,
+    "rush100": 0,
+    "rec100": 0
+   },
+   "anytimeTd": 0.08642209680636719,
+   "points": 0.54,
+   "floor": 0,
+   "ceiling": 0,
+   "lines": [
+    {
+     "market": "player_anytime_td",
+     "label": "to score a TD",
+     "line": null,
+     "probability": 0.08642209680636719,
+     "devigged": false,
+     "book": "FanDuel",
+     "americanOdds": 1000
+    }
+   ],
+   "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "team": null,
+   "opponent": null
+  },
+  {
    "playerName": "Seattle Seahawks",
    "playerId": "seattle seahawks",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 18.5,
+    "pointsAllowed": 17.75,
     "sacks": 2.7024999999999997,
     "takeaways": 1.645,
     "defensiveTds": 0.141
    },
-   "points": 8.3,
-   "floor": 3.8,
-   "ceiling": 17.3,
+   "points": 8.48,
+   "floor": 3.98,
+   "ceiling": 17.48,
    "lines": [],
    "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
    "team": "Seattle Seahawks",
@@ -132,14 +7251,14 @@
    "playerId": "los angeles rams",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 22,
+    "pointsAllowed": 21.25,
     "sacks": 1.8974999999999997,
     "takeaways": 1.1549999999999998,
     "defensiveTds": 0.09899999999999999
    },
-   "points": 5.45,
-   "floor": 0.95,
-   "ceiling": 14.45,
+   "points": 5.62,
+   "floor": 1.12,
+   "ceiling": 14.62,
    "lines": [],
    "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
    "team": "Los Angeles Rams",
@@ -150,14 +7269,14 @@
    "playerId": "indianapolis colts",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 30.25,
-    "sacks": 1.4949999999999999,
-    "takeaways": 0.9099999999999999,
-    "defensiveTds": 0.078
+    "pointsAllowed": 30.75,
+    "sacks": 1.4375,
+    "takeaways": 0.875,
+    "defensiveTds": 0.075
    },
-   "points": 2.8,
-   "floor": -1.7,
-   "ceiling": 11.8,
+   "points": 2.58,
+   "floor": -1.92,
+   "ceiling": 11.58,
    "lines": [],
    "gameId": "ca8982dccb6c3ae01525800317287f02",
    "team": "Indianapolis Colts",
@@ -169,13 +7288,13 @@
    "position": "DST",
    "projection": {
     "pointsAllowed": 23.25,
-    "sacks": 3.105,
-    "takeaways": 1.89,
-    "defensiveTds": 0.162
+    "sacks": 3.1624999999999996,
+    "takeaways": 1.9249999999999998,
+    "defensiveTds": 0.16499999999999998
    },
-   "points": 8.22,
-   "floor": 3.72,
-   "ceiling": 17.22,
+   "points": 8.37,
+   "floor": 3.87,
+   "ceiling": 17.37,
    "lines": [],
    "gameId": "ca8982dccb6c3ae01525800317287f02",
    "team": "Cincinnati Bengals",
@@ -186,14 +7305,14 @@
    "playerId": "minnesota vikings",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 17.25,
+    "pointsAllowed": 17.75,
     "sacks": 3.105,
     "takeaways": 1.89,
     "defensiveTds": 0.162
    },
-   "points": 9.63,
-   "floor": 5.13,
-   "ceiling": 18.63,
+   "points": 9.5,
+   "floor": 5,
+   "ceiling": 18.5,
    "lines": [],
    "gameId": "cf5cefa5556bcd0156bd394171ef6c8e",
    "team": "Minnesota Vikings",
@@ -204,14 +7323,14 @@
    "playerId": "washington commanders",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 24.25,
+    "pointsAllowed": 24.75,
     "sacks": 1.4949999999999999,
     "takeaways": 0.9099999999999999,
     "defensiveTds": 0.078
    },
-   "points": 3.93,
-   "floor": -0.57,
-   "ceiling": 12.93,
+   "points": 3.82,
+   "floor": -0.68,
+   "ceiling": 12.82,
    "lines": [],
    "gameId": "cf5cefa5556bcd0156bd394171ef6c8e",
    "team": "Washington Commanders",
@@ -222,14 +7341,14 @@
    "playerId": "new orleans saints",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 19.25,
-    "sacks": 2.9899999999999998,
-    "takeaways": 1.8199999999999998,
-    "defensiveTds": 0.156
+    "pointsAllowed": 19,
+    "sacks": 3.0475,
+    "takeaways": 1.8549999999999998,
+    "defensiveTds": 0.159
    },
-   "points": 8.85,
-   "floor": 4.35,
-   "ceiling": 17.85,
+   "points": 9.06,
+   "floor": 4.56,
+   "ceiling": 18.06,
    "lines": [],
    "gameId": "8fd00347b6d77ce384d83cba814430d7",
    "team": "New Orleans Saints",
@@ -240,14 +7359,14 @@
    "playerId": "arizona cardinals",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 25.25,
-    "sacks": 1.6099999999999999,
-    "takeaways": 0.9799999999999999,
-    "defensiveTds": 0.08399999999999999
+    "pointsAllowed": 25.5,
+    "sacks": 1.5525,
+    "takeaways": 0.945,
+    "defensiveTds": 0.081
    },
-   "points": 4.01,
-   "floor": -0.49,
-   "ceiling": 13.01,
+   "points": 3.81,
+   "floor": -0.69,
+   "ceiling": 12.81,
    "lines": [],
    "gameId": "8fd00347b6d77ce384d83cba814430d7",
    "team": "Arizona Cardinals",
@@ -295,13 +7414,13 @@
    "position": "DST",
    "projection": {
     "pointsAllowed": 19,
-    "sacks": 2.5875,
-    "takeaways": 1.575,
-    "defensiveTds": 0.135
+    "sacks": 2.6449999999999996,
+    "takeaways": 1.6099999999999999,
+    "defensiveTds": 0.13799999999999998
    },
-   "points": 7.89,
-   "floor": 3.39,
-   "ceiling": 16.89,
+   "points": 8.04,
+   "floor": 3.54,
+   "ceiling": 17.04,
    "lines": [],
    "gameId": "0f23afce92c2f0af28973c0a7533763e",
    "team": "Baltimore Ravens",
@@ -312,14 +7431,14 @@
    "playerId": "cleveland browns",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 21.5,
-    "sacks": 2.0124999999999997,
-    "takeaways": 1.2249999999999999,
-    "defensiveTds": 0.105
+    "pointsAllowed": 22,
+    "sacks": 1.9549999999999998,
+    "takeaways": 1.19,
+    "defensiveTds": 0.102
    },
-   "points": 5.85,
-   "floor": 1.35,
-   "ceiling": 14.85,
+   "points": 5.59,
+   "floor": 1.09,
+   "ceiling": 14.59,
    "lines": [],
    "gameId": "0f23afce92c2f0af28973c0a7533763e",
    "team": "Cleveland Browns",
@@ -330,14 +7449,14 @@
    "playerId": "pittsburgh steelers",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 22.75,
+    "pointsAllowed": 23,
     "sacks": 1.9549999999999998,
     "takeaways": 1.19,
     "defensiveTds": 0.102
    },
-   "points": 5.42,
-   "floor": 0.92,
-   "ceiling": 14.42,
+   "points": 5.37,
+   "floor": 0.87,
+   "ceiling": 14.37,
    "lines": [],
    "gameId": "74cb0e112d069cdbda1671ae85531f43",
    "team": "Pittsburgh Steelers",
@@ -348,14 +7467,14 @@
    "playerId": "carolina panthers",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 19.75,
+    "pointsAllowed": 20,
     "sacks": 2.6449999999999996,
     "takeaways": 1.6099999999999999,
     "defensiveTds": 0.13799999999999998
    },
-   "points": 7.86,
-   "floor": 3.36,
-   "ceiling": 16.86,
+   "points": 7.8,
+   "floor": 3.3,
+   "ceiling": 16.8,
    "lines": [],
    "gameId": "74cb0e112d069cdbda1671ae85531f43",
    "team": "Carolina Panthers",
@@ -398,18 +7517,54 @@
    "opponent": "Miami Dolphins"
   },
   {
-   "playerName": "Las Vegas Raiders",
-   "playerId": "las vegas raiders",
+   "playerName": "New York Jets",
+   "playerId": "new york jets",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 24.5,
+    "pointsAllowed": 19.25,
     "sacks": 2.5875,
     "takeaways": 1.575,
     "defensiveTds": 0.135
    },
-   "points": 6.64,
-   "floor": 2.14,
-   "ceiling": 15.64,
+   "points": 7.83,
+   "floor": 3.33,
+   "ceiling": 16.83,
+   "lines": [],
+   "gameId": "669a7b568c2a64f9a136dadb0eda1da8",
+   "team": "New York Jets",
+   "opponent": "New England Patriots"
+  },
+  {
+   "playerName": "New England Patriots",
+   "playerId": "new england patriots",
+   "position": "DST",
+   "projection": {
+    "pointsAllowed": 21.75,
+    "sacks": 2.0124999999999997,
+    "takeaways": 1.2249999999999999,
+    "defensiveTds": 0.105
+   },
+   "points": 5.8,
+   "floor": 1.3,
+   "ceiling": 14.8,
+   "lines": [],
+   "gameId": "669a7b568c2a64f9a136dadb0eda1da8",
+   "team": "New England Patriots",
+   "opponent": "New York Jets"
+  },
+  {
+   "playerName": "Las Vegas Raiders",
+   "playerId": "las vegas raiders",
+   "position": "DST",
+   "projection": {
+    "pointsAllowed": 24.25,
+    "sacks": 2.6449999999999996,
+    "takeaways": 1.6099999999999999,
+    "defensiveTds": 0.13799999999999998
+   },
+   "points": 6.84,
+   "floor": 2.34,
+   "ceiling": 15.84,
    "lines": [],
    "gameId": "29425f5c68826d615277cf9be2b82e00",
    "team": "Las Vegas Raiders",
@@ -420,32 +7575,68 @@
    "playerId": "tennessee titans",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 27,
-    "sacks": 2.0124999999999997,
-    "takeaways": 1.2249999999999999,
-    "defensiveTds": 0.105
+    "pointsAllowed": 27.25,
+    "sacks": 1.9549999999999998,
+    "takeaways": 1.19,
+    "defensiveTds": 0.102
    },
-   "points": 4.68,
-   "floor": 0.18,
-   "ceiling": 13.68,
+   "points": 4.49,
+   "floor": -0.01,
+   "ceiling": 13.49,
    "lines": [],
    "gameId": "29425f5c68826d615277cf9be2b82e00",
    "team": "Tennessee Titans",
    "opponent": "Las Vegas Raiders"
   },
   {
+   "playerName": "Kansas City Chiefs",
+   "playerId": "kansas city chiefs",
+   "position": "DST",
+   "projection": {
+    "pointsAllowed": 25,
+    "sacks": 1.9549999999999998,
+    "takeaways": 1.19,
+    "defensiveTds": 0.102
+   },
+   "points": 4.94,
+   "floor": 0.44,
+   "ceiling": 13.94,
+   "lines": [],
+   "gameId": "fc7cce3ae7c73cc7151357829e11b6d5",
+   "team": "Kansas City Chiefs",
+   "opponent": "San Francisco 49ers"
+  },
+  {
+   "playerName": "San Francisco 49ers",
+   "playerId": "san francisco ers",
+   "position": "DST",
+   "projection": {
+    "pointsAllowed": 22,
+    "sacks": 2.6449999999999996,
+    "takeaways": 1.6099999999999999,
+    "defensiveTds": 0.13799999999999998
+   },
+   "points": 7.34,
+   "floor": 2.84,
+   "ceiling": 16.34,
+   "lines": [],
+   "gameId": "fc7cce3ae7c73cc7151357829e11b6d5",
+   "team": "San Francisco 49ers",
+   "opponent": "Kansas City Chiefs"
+  },
+  {
    "playerName": "Dallas Cowboys",
    "playerId": "dallas cowboys",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 29,
+    "pointsAllowed": 29.5,
     "sacks": 1.8399999999999999,
     "takeaways": 1.1199999999999999,
     "defensiveTds": 0.096
    },
-   "points": 3.88,
-   "floor": -0.62,
-   "ceiling": 12.88,
+   "points": 3.8,
+   "floor": -0.7,
+   "ceiling": 12.8,
    "lines": [],
    "gameId": "b1c4ec04c3398a9efa25492000858384",
    "team": "Dallas Cowboys",
@@ -456,14 +7647,14 @@
    "playerId": "jacksonville jaguars",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 25,
+    "pointsAllowed": 25.5,
     "sacks": 2.76,
     "takeaways": 1.68,
     "defensiveTds": 0.144
    },
-   "points": 6.97,
-   "floor": 2.47,
-   "ceiling": 15.97,
+   "points": 6.87,
+   "floor": 2.37,
+   "ceiling": 15.87,
    "lines": [],
    "gameId": "b1c4ec04c3398a9efa25492000858384",
    "team": "Jacksonville Jaguars",
@@ -474,14 +7665,14 @@
    "playerId": "detroit lions",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 21.5,
+    "pointsAllowed": 22,
     "sacks": 2.9899999999999998,
     "takeaways": 1.8199999999999998,
     "defensiveTds": 0.156
    },
-   "points": 8.33,
-   "floor": 3.83,
-   "ceiling": 17.33,
+   "points": 8.21,
+   "floor": 3.71,
+   "ceiling": 17.21,
    "lines": [],
    "gameId": "ca92c191ebf7361ea56f9bbc09a5f51b",
    "team": "Detroit Lions",
@@ -492,18 +7683,54 @@
    "playerId": "new york giants",
    "position": "DST",
    "projection": {
-    "pointsAllowed": 27.5,
+    "pointsAllowed": 28,
     "sacks": 1.6099999999999999,
     "takeaways": 0.9799999999999999,
     "defensiveTds": 0.08399999999999999
    },
-   "points": 3.57,
-   "floor": -0.93,
-   "ceiling": 12.57,
+   "points": 3.48,
+   "floor": -1.02,
+   "ceiling": 12.48,
    "lines": [],
    "gameId": "ca92c191ebf7361ea56f9bbc09a5f51b",
    "team": "New York Giants",
    "opponent": "Detroit Lions"
+  },
+  {
+   "playerName": "Cincinnati Bengals",
+   "playerId": "cincinnati bengals",
+   "position": "DST",
+   "projection": {
+    "pointsAllowed": 21.75,
+    "sacks": 3.105,
+    "takeaways": 1.89,
+    "defensiveTds": 0.162
+   },
+   "points": 8.56,
+   "floor": 4.06,
+   "ceiling": 17.56,
+   "lines": [],
+   "gameId": "be268ce293cf4fad1c0c867a3ca4c257",
+   "team": "Cincinnati Bengals",
+   "opponent": "Baltimore Ravens"
+  },
+  {
+   "playerName": "Baltimore Ravens",
+   "playerId": "baltimore ravens",
+   "position": "DST",
+   "projection": {
+    "pointsAllowed": 28.75,
+    "sacks": 1.4949999999999999,
+    "takeaways": 0.9099999999999999,
+    "defensiveTds": 0.078
+   },
+   "points": 3.05,
+   "floor": -1.45,
+   "ceiling": 12.05,
+   "lines": [],
+   "gameId": "be268ce293cf4fad1c0c867a3ca4c257",
+   "team": "Baltimore Ravens",
+   "opponent": "Cincinnati Bengals"
   }
  ]
 }
