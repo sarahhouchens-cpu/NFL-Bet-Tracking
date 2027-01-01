@@ -1,66 +1,54 @@
 {
- "generatedAt": "2026-12-29T04:08:01.009Z",
+ "generatedAt": "2027-01-01T02:21:10.038Z",
  "demo": false,
  "stake": 5,
  "minPayout": 100,
  "games": [
   {
-   "gameId": "be268ce293cf4fad1c0c867a3ca4c257",
-   "home": "Cincinnati Bengals",
-   "away": "Baltimore Ravens",
-   "commenceTime": "2027-01-01T01:15:00Z",
-   "total": 51.5,
-   "homeSpread": -8.5,
-   "teamTotals": {
-    "Cincinnati Bengals": 30,
-    "Baltimore Ravens": 21.5
-   }
-  },
-  {
    "gameId": "c96a3e9e40569b4ed5a546dff131c61d",
    "home": "Jacksonville Jaguars",
    "away": "Washington Commanders",
-   "commenceTime": "2027-01-02T21:30:00Z",
-   "total": 45.5,
-   "homeSpread": -7,
+   "commenceTime": "2027-01-02T21:31:00Z",
+   "total": 43.5,
+   "homeSpread": -6.5,
    "teamTotals": {
-    "Jacksonville Jaguars": 26.25,
-    "Washington Commanders": 19.25
+    "Jacksonville Jaguars": 25,
+    "Washington Commanders": 18.5
    }
   },
   {
    "gameId": "67d842cb73300ef923959105698b63bb",
    "home": "Los Angeles Chargers",
    "away": "Kansas City Chiefs",
-   "commenceTime": "2027-01-03T01:00:00Z",
-   "total": 43.5,
-   "homeSpread": 7,
+   "commenceTime": "2027-01-03T01:01:00Z",
+   "total": 44,
+   "homeSpread": 7.5,
    "teamTotals": {
     "Los Angeles Chargers": 18.25,
-    "Kansas City Chiefs": 25.25
+    "Kansas City Chiefs": 25.75
    }
   },
   {
    "gameId": "e5dd9cc3fd5452d55c250949e946743d",
    "home": "Atlanta Falcons",
    "away": "New Orleans Saints",
-   "commenceTime": "2027-01-03T18:00:00Z",
+   "commenceTime": "2027-01-03T18:01:00Z",
    "total": 45,
-   "homeSpread": 3,
+   "homeSpread": 2,
    "teamTotals": {
-    "Atlanta Falcons": 21,
-    "New Orleans Saints": 24
+    "Atlanta Falcons": 21.5,
+    "New Orleans Saints": 23.5
    }
   },
   {
    "gameId": "d9a186d988a3ede2a33e504f4890fe52",
    "home": "Miami Dolphins",
    "away": "Buffalo Bills",
-   "commenceTime": "2027-01-03T18:00:00Z",
-   "total": 43.5,
-   "homeSpread": 17,
+   "commenceTime": "2027-01-03T18:01:00Z",
+   "total": 44,
+   "homeSpread": 16.5,
    "teamTotals": {
-    "Miami Dolphins": 13.25,
+    "Miami Dolphins": 13.75,
     "Buffalo Bills": 30.25
    }
   },
@@ -68,108 +56,132 @@
    "gameId": "b009f04b4f61b264a5163157c3439dc1",
    "home": "Carolina Panthers",
    "away": "Seattle Seahawks",
-   "commenceTime": "2027-01-03T18:00:00Z",
+   "commenceTime": "2027-01-03T18:01:00Z",
    "total": 45.5,
-   "homeSpread": 3,
+   "homeSpread": 4,
    "teamTotals": {
-    "Carolina Panthers": 21.25,
-    "Seattle Seahawks": 24.25
+    "Carolina Panthers": 20.75,
+    "Seattle Seahawks": 24.75
    }
   },
   {
    "gameId": "f2e03f9b857485bb13211ee0f5eb5935",
    "home": "Cleveland Browns",
    "away": "Indianapolis Colts",
-   "commenceTime": "2027-01-03T18:00:00Z",
-   "total": 40.5,
-   "homeSpread": -4.5,
+   "commenceTime": "2027-01-03T18:01:00Z",
+   "total": 41.5,
+   "homeSpread": -6.5,
    "teamTotals": {
-    "Cleveland Browns": 22.5,
-    "Indianapolis Colts": 18
+    "Cleveland Browns": 24,
+    "Indianapolis Colts": 17.5
+   }
+  },
+  {
+   "gameId": "c8945d476449633912cf51a346ac98ca",
+   "home": "Dallas Cowboys",
+   "away": "New York Giants",
+   "commenceTime": "2027-01-03T18:01:00Z",
+   "total": 53.5,
+   "homeSpread": -3,
+   "teamTotals": {
+    "Dallas Cowboys": 28.25,
+    "New York Giants": 25.25
    }
   },
   {
    "gameId": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
    "home": "Tampa Bay Buccaneers",
    "away": "Los Angeles Rams",
-   "commenceTime": "2027-01-03T18:00:00Z",
-   "total": 40.5,
+   "commenceTime": "2027-01-03T18:01:00Z",
+   "total": 40,
    "homeSpread": 4,
    "teamTotals": {
-    "Tampa Bay Buccaneers": 18.25,
-    "Los Angeles Rams": 22.25
+    "Tampa Bay Buccaneers": 18,
+    "Los Angeles Rams": 22
    }
   },
   {
    "gameId": "bfe51fa0034c9d22a69ffd80e2d717f5",
    "home": "New York Jets",
    "away": "Minnesota Vikings",
-   "commenceTime": "2027-01-03T18:00:00Z",
-   "total": 37.5,
-   "homeSpread": 4.5,
+   "commenceTime": "2027-01-03T18:01:00Z",
+   "total": 38.5,
+   "homeSpread": 4,
    "teamTotals": {
-    "New York Jets": 16.5,
-    "Minnesota Vikings": 21
+    "New York Jets": 17.25,
+    "Minnesota Vikings": 21.25
    }
   },
   {
    "gameId": "d0ffa5ed13cbd7610f9176041464404a",
    "home": "Tennessee Titans",
    "away": "Pittsburgh Steelers",
-   "commenceTime": "2027-01-03T18:00:00Z",
-   "total": 37.5,
-   "homeSpread": 1.5,
+   "commenceTime": "2027-01-03T18:01:00Z",
+   "total": 38,
+   "homeSpread": 2.5,
    "teamTotals": {
-    "Tennessee Titans": 18,
-    "Pittsburgh Steelers": 19.5
+    "Tennessee Titans": 17.75,
+    "Pittsburgh Steelers": 20.25
    }
   },
   {
    "gameId": "08abdb683fcb6d77f66baed136f47283",
    "home": "Arizona Cardinals",
    "away": "Las Vegas Raiders",
-   "commenceTime": "2027-01-03T21:05:00Z",
+   "commenceTime": "2027-01-03T21:06:00Z",
    "total": 46.5,
-   "homeSpread": 5.5,
+   "homeSpread": 5,
    "teamTotals": {
-    "Arizona Cardinals": 20.5,
-    "Las Vegas Raiders": 26
+    "Arizona Cardinals": 20.75,
+    "Las Vegas Raiders": 25.75
+   }
+  },
+  {
+   "gameId": "12089441cea51add4694cdde98b4a5b7",
+   "home": "Chicago Bears",
+   "away": "Detroit Lions",
+   "commenceTime": "2027-01-03T21:26:00Z",
+   "total": 49.5,
+   "homeSpread": -5.5,
+   "teamTotals": {
+    "Chicago Bears": 27.5,
+    "Detroit Lions": 22
    }
   },
   {
    "gameId": "e7820b1226edbb1ef1fddce6b20f963d",
    "home": "San Francisco 49ers",
    "away": "Philadelphia Eagles",
-   "commenceTime": "2027-01-03T21:05:00Z",
-   "total": 41.5,
-   "homeSpread": -17,
+   "commenceTime": "2027-01-03T21:26:00Z",
+   "total": 39,
+   "homeSpread": -16,
    "teamTotals": {
-    "San Francisco 49ers": 29.25,
-    "Philadelphia Eagles": 12.25
+    "San Francisco 49ers": 27.5,
+    "Philadelphia Eagles": 11.5
    }
   },
   {
    "gameId": "f62dba1e231083f489c391271a1f171c",
    "home": "New England Patriots",
    "away": "Denver Broncos",
-   "commenceTime": "2027-01-04T01:20:00Z",
+   "commenceTime": "2027-01-04T01:21:00Z",
    "total": 38.5,
-   "homeSpread": 3,
+   "homeSpread": 2.5,
    "teamTotals": {
-    "New England Patriots": 17.75,
-    "Denver Broncos": 20.75
+    "New England Patriots": 18,
+    "Denver Broncos": 20.5
    }
   },
   {
    "gameId": "37bc346543da471e067b695b862ccfe9",
    "home": "Green Bay Packers",
    "away": "Houston Texans",
-   "commenceTime": "2027-01-05T01:15:00Z",
-   "total": 43,
+   "commenceTime": "2027-01-05T01:16:00Z",
+   "total": 41,
    "homeSpread": -3.5,
    "teamTotals": {
-    "Green Bay Packers": 23.25,
-    "Houston Texans": 19.75
+    "Green Bay Packers": 22.25,
+    "Houston Texans": 18.75
    }
   }
  ],
